@@ -1,6 +1,4 @@
-# How do I get started?
-
-### Please do NOT try to install this list with a pirated copy of Skyrim VR. SKSE doesn’t work with it and you’ll likely waste my time as well as yours when you’ll be inevitably asking for support on why your game is crashing/freezing. Buy the game.
+***Please do NOT try to install this list with a pirated copy of Skyrim VR. SKSE doesn’t work with it and you’ll likely waste my time as well as yours when you’ll be inevitably asking for support on why your game is crashing/freezing. Buy the game.***
 
 This automated mod list installer will not give you a working game out of the box, please follow all steps in this guide before attempting to play. This process requires 186GB of free space (118GB Install + 68GB Downloads) and will take a few hours to install, though most of that time will be spent in the automated part of the list.
 
