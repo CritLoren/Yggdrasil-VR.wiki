@@ -1,3 +1,4 @@
+# Cleaning Up
 The first step, we’re going to delete any files you may have still lingering from old installations or previous mod packs or mod lists. Cleaning your system of any Skyrim VR related files ensures that Wabbajack will run into as few problems as possible during installation. 
 
 1. Please delete the following directories if they exist (where X is the drive you have Skyrim VR installed; copy the text for each line in the address bar of a file manager window):
@@ -15,3 +16,6 @@ And make sure you cleanly remove Vortex and any deployed mods as well, if you've
 This is where you will point the Wabbajack Installer’s Installation Location.
 
 If you don't have enough storage on the drive to have both the install and the downloads, or simply want to have the files stored somewhere else you may want to create a MO2 VR Downloads folder on another drive (like a storage HDD; the downloads drive's speed does not matter past the installation). That drive needs to have at least as much free space as mentioned at the top of this page.
+
+# Skyrim's Own Initialisation
+Before we launch Wabbajack and proceed with the install, you need to launch Skyrim VR directly from Steam at least once before moving any further. This will decrypt your newly installed game files and create the registry entries needed for Wabbajack to locate your game install. **This is a mandatory step**. It's recommended, if you haven't played Skyrim VR before, to get accustomed to the gameplay (but not the controls necessarily) of this title.
