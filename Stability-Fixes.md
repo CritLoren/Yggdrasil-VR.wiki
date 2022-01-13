@@ -3,9 +3,7 @@ In order to remove as many outside causes for bugs and crashes, you must do the 
 - If you have any Logitech Keyboard or Mouse “tray” applications running in the background of your computer, close them before launching Skyrim VR.  It has been known to cause random CTD issues with Skyrim VR;
 - If you have any Sonic Suite “tray” applications running in the background of your computer, close them before launching Skyrim VR.  It has been known to cause audio issues with Skyrim VR;
 - [Add the Wabbajack folder, MO2 and Skyrim VR folders to your antivirus' exclusions](https://www.google.com/search?q=how+to+add+exclusions+to+%5Binsert+antivirus%5D+antivirus).
-- Block any outgoing connections from the Skyrim VR process in your Windows Firewall. This has been proven to greatly reduce CTD issues due to an odd interaction between the Skyrim VR binary and open external network connections.
-
-[PLACEHOLDER]
+- [Block any outgoing connections](https://www.wikihow.com/Block-a-Program-with-Windows-Firewall#Blocking-a-Program) from `SkyrimVR.exe` process in your Windows Firewall. This has been proven to greatly reduce CTD issues due to an odd interaction between the Skyrim VR binary and open external network connections.
 
 ## Virtual Memory
 - You should also make sure that your memory (RAM + Pagefile) is at least **30GB**. If it's not, do the following steps:
