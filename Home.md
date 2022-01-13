@@ -2,8 +2,8 @@
 This automated mod list installer will not give you a working game out of the box, please follow all steps in this guide before attempting to play. This process will take a few hours to install, though most of that time will be spent in the automated part of the list (automation depends on your nexus premium status).
 
 Before we get started however, you will need the following:
-- [A legal copy of Skyrim VR on Steam](https://isthereanydeal.com/game/elderscrollsvskyrimvr/info/);
-- A Premium Nexus account (otherwise you *will* have to spend a few days constantly clicking Download on all those mod pages);
+- [A legal copy of Skyrim VR](https://isthereanydeal.com/game/elderscrollsvskyrimvr/info/);
+- [A Premium Nexus account](https://users.nexusmods.com/account/billing) (otherwise you *will* have to spend a few days constantly clicking Download on all those mod pages);
 - An SSD with at least 200GB of free space, outside of Skyrim VR's used space (you can clear up half of it once the install is complete);
 - A downloaded copy of [Wabbajack](https://github.com/wabbajack-tools/wabbajack/releases/latest/download/Wabbajack.exe) which is to be placed in a folder by itself on the root of one of your drives (like `D:/Wabbajack/`) with at least 30GB free space;
 - A cup of coffee, as this will take a few hours ☕
