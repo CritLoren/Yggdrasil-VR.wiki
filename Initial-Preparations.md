@@ -1,3 +1,5 @@
+https://github.com/m-vlad/narsil-vr/wiki/Initial-Preparations
+
 # Cleaning Up
 The first step, we’re going to delete any files you may have still lingering from old installations or previous mod packs or mod lists. Cleaning your system of any Skyrim VR related files ensures that Wabbajack will run into as few problems as possible during installation. 
 
