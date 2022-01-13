@@ -1,3 +1,5 @@
+![Narsil VR](https://github.com/m-vlad/narsil-vr/blob/main/assets/1.5.2%20-%20Steam%20Banner.png)
+
 ## General Fixes
 In order to remove as many outside causes for bugs and crashes, you must do the following:
 - If you have any Logitech Keyboard or Mouse “tray” applications running in the background of your computer, close them before launching Skyrim VR.  It has been known to cause random CTD issues with Skyrim VR;
