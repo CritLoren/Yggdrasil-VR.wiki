@@ -15,6 +15,10 @@
     2. [Setting Up MO2](https://github.com/m-vlad/narsil-vr/wiki/The-Last-Steps#setting-up-mo2)
     3. [Setting up Physical Sneaking](https://github.com/m-vlad/narsil-vr/wiki/The-Last-Steps#setting-up-physical-sneaking)
 5. [Launching the Game](https://github.com/m-vlad/narsil-vr/wiki/Launching-the-Game)
+    1. [Setting up a Shortcut](https://github.com/m-vlad/narsil-vr/wiki/Launching-the-Game#setting-up-a-shortcut)
+    2. [Performance Tips](https://github.com/m-vlad/narsil-vr/wiki/Launching-the-Game#performance-tips)
+    3. [Booting into Skyrim](https://github.com/m-vlad/narsil-vr/wiki/Launching-the-Game#booting-into-skyrim)
+    4. [In-Game Setup](https://github.com/m-vlad/narsil-vr/wiki/Launching-the-Game#in-game-setup)
 
 ## General Knowledge
 1. FAQ
