@@ -4,10 +4,8 @@
 ### 🧹 Initial Preparations
 1. [Cleaning Up](https://github.com/m-vlad/narsil-vr/wiki/Initial-Preparations#cleaning-up)
 2. [Skyrim's Own Initialization](https://github.com/m-vlad/narsil-vr/wiki/Initial-Preparations#skyrims-own-initialisation)
-
-### 🛠 Stability Fixes
-1. [General Fixes](https://github.com/m-vlad/narsil-vr/wiki/Stability-Fixes#general-fixes)
-2. [Virtual Memory](https://github.com/m-vlad/narsil-vr/wiki/Stability-Fixes#general-fixes)
+3. [General Fixes](https://github.com/m-vlad/narsil-vr/wiki/Initial-Preparations#general-fixes)
+4. [Virtual Memory](https://github.com/m-vlad/narsil-vr/wiki/Initial-Preparations#virtual-memory)
 
 ### 🖥 Installing the List
 1. [Downloading the Installer](https://github.com/m-vlad/narsil-vr/wiki/Installing-the-list#downloading-the-installer)
