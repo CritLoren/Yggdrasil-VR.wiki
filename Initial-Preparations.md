@@ -22,6 +22,7 @@ If you don't have enough storage on the drive to have both the install and the d
 # Skyrim's Own Initialisation
 Before we launch Wabbajack and proceed with the install, you need to launch Skyrim VR directly from Steam at least once before moving any further. This will decrypt your newly installed game files and create the registry entries needed for Wabbajack to locate your game install. **This is a mandatory step**. It's recommended, if you haven't played Skyrim VR before, to get accustomed to the gameplay (but not the controls necessarily) of this title.
 
+# Stability Fixes
 ## General Fixes
 In order to remove as many outside causes for bugs and crashes, you must do the following:
 - If you have any Logitech Keyboard or Mouse “tray” applications running in the background of your computer, close them before launching Skyrim VR.  It has been known to cause random CTD issues with Skyrim VR;
@@ -29,7 +30,6 @@ In order to remove as many outside causes for bugs and crashes, you must do the 
 - [Add the Wabbajack folder, MO2 and Skyrim VR folders to your antivirus' exclusions](https://www.google.com/search?q=how+to+add+exclusions+to+%5Binsert+antivirus%5D+antivirus).
 - [Block any outgoing connections](https://www.wikihow.com/Block-a-Program-with-Windows-Firewall#Blocking-a-Program) from `SkyrimVR.exe` process in your Windows Firewall. This has been proven to greatly reduce CTD issues due to an odd interaction between the Skyrim VR binary and open external network connections.
 
-# Stability Fixes
 ## Virtual Memory
 - You should also make sure that your memory (RAM + Pagefile) is at least **30GB**. If it's not, do the following steps:
    1. Press Windows + R on your keyboard and enter `sysdm.cpl ,3`
