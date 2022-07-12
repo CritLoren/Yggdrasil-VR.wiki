@@ -1,4 +1,4 @@
-![Narsil VR](https://github.com/m-vlad/narsil-vr/blob/main/assets/1.5.2%20-%20Steam%20Banner.png)
+![Yggdrasil VR](https://github.com/m-vlad/Yggdrasil-vr/blob/main/assets/smol-banner.png)
 
 This automated mod list installer will not give you a working game out of the box, please follow all steps in this guide before attempting to play. This process will take a few hours to install, though most of that time will be spent in the automated part of the list (automation depends on your nexus premium status).
 
