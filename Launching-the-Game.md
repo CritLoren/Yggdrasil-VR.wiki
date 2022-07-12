@@ -1,8 +1,8 @@
-![Narsil VR](https://github.com/m-vlad/narsil-vr/blob/main/assets/1.5.2%20-%20Steam%20Banner.png)
+![Yggdrasil VR](https://github.com/m-vlad/Yggdrasil-vr/blob/main/assets/smol-banner.png)
 ## Setting up a shortcut
-Due to how MO2 works, you will have to launch Narsil through it every time you want to play this list. Otherwise, the mods don't get loaded into the game and you'll be playing vanilla. Luckily, you can just copy the "Start Narsil VR" shortcut from `X:\Narsil VR\` to your desktop, and launch that whenever you want to start the game.
+Due to how MO2 works, you will have to launch Yggdrasil through it every time you want to play this list. Otherwise, the mods don't get loaded into the game and you'll be playing vanilla. Luckily, you can just copy the "Start Yggdrasil VR" shortcut from `X:\Yggdrasil VR\` to your desktop, and launch that whenever you want to start the game.
 
-If you want to add Narsil to your Oculus Dashboard or Steam VR games, you'll want to find a way to add a custom shortcut, then point it at `MO2 - Narsil VR.exe` and in the launch options / arguments screen add in `"moshortcut://:Narsil VR (SKSE)"`, with the quotation marks.
+If you want to add Yggdrasil to your Oculus Dashboard or Steam VR games, you'll want to find a way to add a custom shortcut, then point it at `MO2 - Yggdrasil VR.exe` and in the launch options / arguments screen add in `"moshortcut://:Yggdrasil VR (SKSE)"`, with the quotation marks.
 
 ## Performance tips
 ### Oculus HMDs
@@ -12,13 +12,13 @@ If you're playing with an Oculus HMD, I highly recommend you set up [Open Compos
 If you're not playing with an Oculus HMD, or simply prefer to use Steam VR you’re going to want to start up Steam VR the same as you usually do and wait until you load into either Steam VR Home (Which, by the way, I recommend disabling. It will improve performance, since it's usually kept in memory even while playing) or into an Empty Loading environment, this will depend on how you have Steam VR setup on your system.
 
 ## Booting into Skyrim
-You are now ready to use your new modded Skyrim VR setup! You can either open your Steam VR menu and switch to your Virtual Desktop View or take off your headset and manually use your monitor and mouse to click the “Run” button in MO2, making sure that Narsil VR is the selected option.
+You are now ready to use your new modded Skyrim VR setup! You can either open your Steam VR menu and switch to your Virtual Desktop View or take off your headset and manually use your monitor and mouse to click the “Run” button in MO2, making sure that Yggdrasil VR is the selected option.
 
 ## In-Game Setup
 ### Main Menu & Character Creation
-Once you’ve booted to the Skyrim VR you will initially be floating in a black void as everything loads (Narsil (the broken sword) might appear to be floating slightly below you somewhere. Don’t panic, this means that things are still loading). Eventually embers will appear and Narsil and the main menu will pop into view directly in front of you.  
+Once you’ve booted to the Skyrim VR you will initially be floating in a black void as everything loads (Yggdrasil (the broken sword) might appear to be floating slightly below you somewhere. Don’t panic, this means that things are still loading). Eventually embers will appear and Yggdrasil and the main menu will pop into view directly in front of you.  
 
-Now you just need to select `New Game` (Check [PLACEHOLDER] for the control scheme Narsil uses) and wait for the Realm of Lorkhan to finish loading. Design your character as you’d prefer and then name yourself as usual (Look around for a keyboard if it looks like it's stuck asking you for a name).
+Now you just need to select `New Game` (Check [PLACEHOLDER] for the control scheme Yggdrasil uses) and wait for the Realm of Lorkhan to finish loading. Design your character as you’d prefer and then name yourself as usual (Look around for a keyboard if it looks like it's stuck asking you for a name).
 
 ### VRIK & MCMs
 Once you’ve finalized your choices and given control of your character you’ll see a bunch of messages start popping up to the top of your Field of View. These are the various mods and MCM menus initializing that you **MUST WAIT** for until they stop popping up before you can continue onto your final MCM setup in the next step. **DO NOT PAUSE OR OPEN THE MENU DURING THIS WAITING PERIOD.** Doing so can cause some mods to not initialize correctly.
