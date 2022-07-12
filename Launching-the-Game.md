@@ -26,3 +26,5 @@ Once you’ve finalized your choices and given control of your character you’l
 After you're done setting up the character, go into your `Magic` menu (`B` by default) and in the `Powers` tab select `Dragonborn Awakening`. Close the menu, and press the **Shout** button on your controller (`A` by default) to select if your character will be a dragonborn or not. If you haven't played Skyrim before, I'd recommend you choose **yes**, as choosing **no** will cut off a few quests preemptively, as you're just a regular person.
 
 Once you've chosen this, you can use the same Magic menu to equip the VRIK Calibration Power to recalibrate your height (make sure to deselect it after, otherwise you might accidentally trigger it).
+
+You should be good to go! Make sure to make a save first however :)
