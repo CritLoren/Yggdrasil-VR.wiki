@@ -1,7 +1,7 @@
 ![Yggdrasil VR](https://github.com/m-vlad/Yggdrasil-vr/blob/main/assets/smol-banner.png)
 
 
-## 📖 General Knowledge
+## General Knowledge
 1. [About](https://github.com/m-vlad/Yggdrasil-VR#readme)
 1. [FAQ](https://github.com/m-vlad/Yggdrasil-VR/wiki/FAQ)
 2. [Discord](https://discord.gg/CKrfyPmZ8H)
