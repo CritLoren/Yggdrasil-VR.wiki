@@ -32,3 +32,5 @@ To figure out correct values, disregard the comments in the file, get your (metr
 Test the values in-game, and adjust accordingly after the installation is complete.
 
 ***If you are unable to play standing, or just prefer playing sitting down, you can just untick the box next to Auto Sneak and Jump VR in the left panel in MO2 (you should also lower the in-game difficulty later on when we open Skyrim, as the gameplay difficulty Yggdrasil comes with assumes being able to i-frame dodge), however you'll have to find other ways to avoid damage from enemies (some dodge windows will still be given by *Physical Dodge VR*).***
+
+### You're almost there now, just a couple more things to do [in game and you're ready to go ‣](https://github.com/m-vlad/Yggdrasil-vr/wiki/Launching-the-Game#setting-up-a-shortcut)
