@@ -38,3 +38,5 @@ In order to remove as many outside causes for bugs and crashes, you must do the 
    4. Disable `Automatically manage paging file size` for all drives
    5. If you have more than one drive, try enabling it for at least one more drive as a backup (make sure it has a decent bit of free space, like 15GB). Set the size to `System managed size`.
 Otherwise, set a custom size for the drive it's currently on and increase the maximum size to be at least 20GB.
+
+### You're doing great so far! Let's actually [start downloading Yggdrasil ‣](https://github.com/m-vlad/Yggdrasil-vr/wiki/Installing-the-list#downloading-the-installer)
