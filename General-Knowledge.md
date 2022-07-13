@@ -35,7 +35,7 @@ To purchase things interact directly with the item via Grip/A. Using HIGGS to lo
 
 3. Lower the fade sliders (Settings > Display or Settings > VR Performance) to minimum and see if that improves performance on your side.
 
-As a last resort, you can disable the Asset Merges (Narsil - Asset Merge - XXXXX) at the end of the left panel in MO2. This will improve performance if your issue is VRAM related, at the cost of losing most texture replacers and potentially causing some objects to show up as purple since they have no texture anymore.
+As a last resort, you can disable the Asset Merges (X.X - Asset Merge - XXXXX) at the end of the left panel in MO2, under the `Compiled Assets` category. This will improve performance if your issue is VRAM related, at the cost of losing most texture replacers and potentially causing some objects to show up as purple since they have no texture anymore.
 
 ### Q.10) OK, I got how to increase performance, but what if I want to decrease it? I’ve got a good GPU, I wanna push it more!!
 An easy “fix” for your high fps is to just install Scenery ENB and disable features until you reach a good compromise for your gameplay.
@@ -67,4 +67,19 @@ You might’ve accidentally triggered the `TCL` gesture (used for debugging and 
 This is sadly a byproduct of Simpler Knock, a mod that lets you knock at people’s doors and potentially  get invited inside outside of the NPC’s regular hours. If you know you own the place or simply want to break in, sneak first and that should give you the vanilla behaviour.
 
 ### Q.16) I’m not getting any experience even though I’ve fought tens of enemies!
-Check first that you’re not tired (`Spell` menu > `Status` (last tab)). If that’s not the case, something might be blocking the Uncapper plugin from working correctly. Open an issue and post your SKSE & Uncapper logs from My documents\My Games\Skyrim VR folder on the #narsil-support channel on the Wabbajack discord server.
+Check first that you’re not tired (`Spell` menu > `Status` (last tab)). If that’s not the case, something might be blocking the Uncapper plugin from working correctly. [Open an issue](https://github.com/m-vlad/Yggdrasil-VR/issues/new?assignees=&labels=&template=bug_report.md&title=) and post your SKSE & Uncapper logs from My documents\My Games\Skyrim VR folder on the #narsil-support channel on the Wabbajack discord server.
+
+### Q.17) I don’t want the survival mechanics/I play as undead, where do I disable them?
+Check in the SunHelm MCM.
+
+### Q.18) I’m fine with it triggering sometimes by accidents, how do I activate spell/weapon/shout commands back?
+You'll need to download Dragonborn Unlimited for that.
+
+### Q.19) I can’t sneak? I’m pressing the button and it flashes for a second but nothing happens.
+*Auto Sneak and Jump* is managing your sneaking, and due to how it works, it will continuously check your current hmd position to know whether you’re physically sneaking or not. Sadly there isn’t a way to have both physical sneaking and button sneaking with the current way of doing things, so you’re going to have to disable auto sneak and jump if you want to use the button method.
+
+### Q.20) I see Dragonborn Speaks Naturally is installed and enabled but they’re not working. Why’s that?
+By default, DSN is configured to only manage dialogue. This choice was made because the voice commands for the other features are a bit wonky and can trigger accidentally (you can have your journal opening randomly, or the map, or you’ll have the Flames spell equipped randomly).
+
+### Q.21) Is it safe to add X?
+No idea, but considering how complex this modlist is I won't be offering support for adding/removing mods nor will I offer support if you encounter any problems after, unless you can replicate them on a fresh Yggdrasil VR install. If you're fine with that, you might want to look into [Lively's Learn to Mod wiki](https://github.com/LivelyDismay/Learn-To-Mod/wiki). You'll want to disable all mods from the bottom to the Synthesis patch, Synthesis patch included, add your mod somewhere there, do conflict checking in xEdit and make a separate patch that you'll load right after, then run Synthesis and reenable the rest of the mods after. Don't ask me for more info on this.
