@@ -1,5 +1,12 @@
 ![Yggdrasil VR](https://github.com/m-vlad/Yggdrasil-vr/blob/main/assets/smol-banner.png)
 
+
+## 📖 General Knowledge
+1. [About](https://github.com/m-vlad/Yggdrasil-VR#readme)
+1. [FAQ](https://github.com/m-vlad/Yggdrasil-VR/wiki/FAQ)
+2. [Discord](https://discord.gg/CKrfyPmZ8H)
+3. [Patreon](https://www.patreon.com/mvlad)
+
 ## Installing Yggdrasil VR
 ### 🧹 Initial Preparations
 1. [Cleaning Up](https://github.com/m-vlad/Yggdrasil-vr/wiki/Initial-Preparations#cleaning-up)
@@ -21,7 +28,3 @@
 2. [Performance Tips](https://github.com/m-vlad/Yggdrasil-vr/wiki/Launching-the-Game#performance-tips)
 3. [Booting into Skyrim](https://github.com/m-vlad/Yggdrasil-vr/wiki/Launching-the-Game#booting-into-skyrim)
 4. [In-Game Setup](https://github.com/m-vlad/Yggdrasil-vr/wiki/Launching-the-Game#in-game-setup)
-
-## 📖 General Knowledge
-1. [FAQ](https://github.com/m-vlad/Yggdrasil-VR/wiki/General-Knowledge#faq)
-2. Other links
