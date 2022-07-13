@@ -27,4 +27,7 @@ After you're done setting up the character, go into your `Magic` menu (`B` by de
 
 Once you've chosen this, you can use the same Magic menu to equip the VRIK Calibration Power to recalibrate your height (make sure to deselect it after, otherwise you might accidentally trigger it).
 
-You should be good to go! Make sure to make a save first however :)
+## The end of a trial & the beginning of a journey
+
+Congratulations on finishing this installation! I bet it must've felt like a trial at points. And while this trial may have ended, your journey has just begun. Enjoy it, and [share your cool moments on the Discord](https://discordapp.com/channels/819223849769631785/857421531926888448)!
+_P.S.: Don't disable any mods unless you know what you're doing, especially on an existing save!_
