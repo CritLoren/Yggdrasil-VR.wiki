@@ -24,6 +24,6 @@ Once Wabbajack has finished installing, the screen will look similar to the scre
 
 
 If the install failed however, check that:
-‣ You have completed the steps in [Initial Preparations](https://github.com/m-vlad/Yggdrasil-vr/wiki/Initial-Preparations) correctly;
-‣ You have enough space on your drive;
+1. You have completed the steps in [Initial Preparations](https://github.com/m-vlad/Yggdrasil-vr/wiki/Initial-Preparations) correctly;
+2. You have enough space on your drive;
 Then restart your PC and try again. If you're still encountering issues, make sure you installed Skyrim VR in English, and that a clean reinstall of it doesn't solve the issue. If it's still not working, [ask on the Discord in the #tech-support channel](https://discord.gg/BEUkAchJGW).
