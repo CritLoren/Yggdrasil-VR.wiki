@@ -20,10 +20,10 @@ If you’ve never used Wabbajack previously it will now open it’s internal bro
 
 Once Wabbajack has finished installing, the screen will look similar to the screenshot below.
 ![Installer Preview](https://github.com/m-vlad/Yggdrasil-vr/blob/main/readme/install-complete.jpg)
-You can now safely close Wabbajack and move onto [PLACEHOLDER NEXT STEP].
+### If it all went well, you can now safely close Wabbajack and move onto [copying the `Game Folder Files` ‣](https://github.com/m-vlad/Yggdrasil-vr/wiki/The-Last-Steps#copying-the-game-folder-files)
 
 
 If the install failed however, check that:
 ‣ You have completed the steps in [Initial Preparations](https://github.com/m-vlad/Yggdrasil-vr/wiki/Initial-Preparations) correctly;
 ‣ You have enough space on your drive;
-Then restart your PC and try again. If you're still encountering issues, check [PLACEHOLDER TROUBLESHOOTING LINK]
+Then restart your PC and try again. If you're still encountering issues, make sure you installed Skyrim VR in English, and that a clean reinstall of it doesn't solve the issue. If it's still not working, [ask on the Discord in the #tech-support channel](https://discord.gg/BEUkAchJGW).
