@@ -1,8 +1,8 @@
 ![Yggdrasil VR](https://github.com/m-vlad/Yggdrasil-vr/blob/main/assets/smol-banner.png)
 ## Setting up a shortcut
-Due to how MO2 works, you will have to launch Yggdrasil through it every time you want to play this list. Otherwise, the mods don't get loaded into the game and you'll be playing vanilla. Luckily, you can just copy the "Start Yggdrasil VR" shortcut from `X:\Yggdrasil VR\` to your desktop, and launch that whenever you want to start the game.
+Due to how MO2 works, you will have to launch Yggdrasil through it every time you want to play this list. Otherwise, the mods don't get loaded into the game and you'll be playing vanilla.
 
-If you want to add Yggdrasil to your Oculus Dashboard or Steam VR games, you'll want to find a way to add a custom shortcut, then point it at `MO2 - Yggdrasil VR.exe` and in the launch options / arguments screen add in `"moshortcut://:Yggdrasil VR (SKSE)"`, with the quotation marks.
+If you want to add Yggdrasil to your Oculus Dashboard or Steam VR games, you'll want to find a way to add a custom shortcut, then point it at `MO2 - Yggdrasil VR.exe` and in the launch options / arguments screen add in `"moshortcut://:Launch Yggdrasil VR"`, with the quotation marks.
 
 ## Performance tips
 ### Oculus HMDs
