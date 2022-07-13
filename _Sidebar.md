@@ -5,7 +5,7 @@
 1. [About](https://github.com/m-vlad/Yggdrasil-VR#readme)
 1. [FAQ](https://github.com/m-vlad/Yggdrasil-VR/wiki/FAQ)
 2. [Discord](https://discord.gg/CKrfyPmZ8H)
-3. [Patreon](https://www.patreon.com/mvlad)
+3. [Patreon](https://www.patreon.com/crithion)
 
 ## Installing Yggdrasil VR
 ### 🧹 Initial Preparations
