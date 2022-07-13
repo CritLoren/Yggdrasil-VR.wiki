@@ -13,4 +13,4 @@ If you prefer having a video guide, you can also watch [Gingas' tutorial](https:
 
 ***Please do NOT try to install this list with a pirated copy of Skyrim VR. SKSE doesn’t work with it and you’ll likely waste my time as well as yours when you’ll be inevitably asking for support on why your game is crashing/freezing. Buy the game.***
 
-### Either way, you can proceed to the next step, which is [Cleaning Up ‣](https://github.com/m-vlad/Yggdrasil-vr/wiki/Initial-Preparations#cleaning-up)
+### If you've got all of the above, you can proceed to the next step, which is [Cleaning Up ‣](https://github.com/m-vlad/Yggdrasil-vr/wiki/Initial-Preparations#cleaning-up)
