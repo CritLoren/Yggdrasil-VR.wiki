@@ -1,5 +1,5 @@
 ![Yggdrasil VR](https://github.com/m-vlad/Yggdrasil-vr/blob/main/assets/smol-banner.png)
-## FAQ
+
 ### Q.1) I’m getting a constant “Waiting” message and my HMD view keeps freezing up. Is my PC too slow?
 Unfortunately, this is a read/write issue, meaning something in your PC has troubles catching up. It’s usually an issue when the game is installed on a HDD as those are too slow for a modded Skyrim setup.
 
