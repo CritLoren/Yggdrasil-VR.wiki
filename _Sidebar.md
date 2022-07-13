@@ -22,6 +22,6 @@
 3. [Booting into Skyrim](https://github.com/m-vlad/Yggdrasil-vr/wiki/Launching-the-Game#booting-into-skyrim)
 4. [In-Game Setup](https://github.com/m-vlad/Yggdrasil-vr/wiki/Launching-the-Game#in-game-setup)
 
-## General Knowledge
-1. FAQ
-2. Troubleshooting
+## 📖 General Knowledge
+1. [FAQ](https://github.com/m-vlad/Yggdrasil-VR/wiki/General-Knowledge#faq)
+2. Other links
