@@ -30,4 +30,5 @@ Once you've chosen this, you can use the same Magic menu to equip the VRIK Calib
 ## The end of a trial & the beginning of a journey
 
 Congratulations on finishing this installation! I bet it must've felt like a trial at points. And while this trial may have ended, your journey has just begun. Enjoy it, and [share your cool moments on the Discord](https://discordapp.com/channels/819223849769631785/857421531926888448)! If you'd like a head start on some mechanics that might be easy to miss, check out the [Gameplay Tips section](https://github.com/m-vlad/Yggdrasil-VR/wiki/Gameplay-Tips).
+
 _P.S.: Don't disable any mods unless you know what you're doing, especially on an existing save!_
