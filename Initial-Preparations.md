@@ -10,7 +10,7 @@ The first step, we’re going to delete any files you may have still lingering f
 - `%LocalAppData%\Skyrim VR`
 - `%LocalAppData%\Mod Organizer`
 - `%AppData%\Mod Organizer`
-And make sure you cleanly remove Vortex and any deployed mods as well, if you've previously used Vortex for Skyrim VR.
+And make sure you have undeployed any Vortex installations to your Skyrim VR folder, if you've previously used Vortex for Skyrim VR.
 
 2. Next reinstall Skyrim VR **in English** making sure **it IS NOT installed into a Program Files directory** but instead in a Steam Library folder (due to permission issues). [See here](https://support.steampowered.com/kb_article.php?ref=7418-YUBN-8129) for instructions on how to set-up a Steam Library folder. If you only have One storage drive and cannot normally create a second Steam Library folder use [this tool](https://github.com/LostDragonist/steam-library-setup-tool/wiki/Usage-Guide) to do so.
 
