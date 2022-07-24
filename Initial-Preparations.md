@@ -30,6 +30,11 @@ In order to remove as many outside causes for bugs and crashes, you must do the 
 - [Add the Wabbajack folder, MO2 and Skyrim VR folders to your antivirus' exclusions](https://www.google.com/search?q=how+to+add+exclusions+to+%5Binsert+antivirus%5D+antivirus).
 - [Block any outgoing connections](https://www.wikihow.com/Block-a-Program-with-Windows-Firewall#Blocking-a-Program) from `SkyrimVR.exe` process in your Windows Firewall. This has been proven to greatly reduce CTD issues due to an odd interaction between the Skyrim VR binary and open external network connections.
 
+## Controlled Folder Access
+Open the **Windows Security** app, and under **Virus and Threat Protection** go to **Ransomware Protection** and make sure `Controlled Folder Access` is off, like in the image below.
+
+![image](https://user-images.githubusercontent.com/22298459/180663687-8d2e8e5d-4b3b-4d33-819a-40e75cb56761.png)
+
 ## Virtual Memory
 - You should also make sure that your memory (RAM + Pagefile) is at least **30GB**. If it's not, do the following steps:
    1. Press Windows + R on your keyboard and enter `sysdm.cpl ,3`
