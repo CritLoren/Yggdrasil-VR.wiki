@@ -10,6 +10,7 @@
 
 ## Installing Yggdrasil VR
 ### 🧹 Initial Preparations
+0. [Prerequisites](https://github.com/m-vlad/Yggdrasil-VR/wiki)
 1. [Cleaning Up](https://github.com/m-vlad/Yggdrasil-vr/wiki/Initial-Preparations#cleaning-up)
 2. [Skyrim's Own Initialization](https://github.com/m-vlad/Yggdrasil-vr/wiki/Initial-Preparations#skyrims-own-initialisation)
 3. [General Fixes](https://github.com/m-vlad/Yggdrasil-vr/wiki/Initial-Preparations#general-fixes)
