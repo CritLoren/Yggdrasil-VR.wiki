@@ -33,18 +33,16 @@ If you're playing from an HDD, I am sorry to say that there's not much to do. Sk
 
 1a. If you're using Virtual Desktop, then you need to go into Steam VR's settings, go to Video, click "Per-Application" settings, chose Skyrim VR then make sure that the SS is set to about 1400x1400 to 1500x1500 (doesn't have to be exact, just shoot for that), that will fix the rendering issues.
 
-1b. If you're using Oculus Air set the resolution in the Oculus Debug tool to 0.8 or 0.9 and ALSO get Open Composite, this will GREATLY improve game performance AND as a result perceived clarity. It is however not compatible with MageVR (disabled by default anyway), VR FPS Stabilizer and Virtual Desktop (use with Oculus Air Link instead).
+1b. If you're using Oculus Air set the resolution in the Oculus Debug tool to 0.8 or 0.9 and ALSO get Open Composite, this will GREATLY improve game performance AND as a result perceived clarity. It is however not compatible with MageVR (not included in the list), VR FPS Stabilizer (also not included in the list) and Virtual Desktop (use with Oculus Air Link instead).
 
 2. If you have an NVIDIA GPU, update to version 471 of the driver.
 
-3. Lower the fade sliders (Settings > Display or Settings > VR Performance) to minimum and see if that improves performance on your side.
+3. Lower the fade sliders (**Settings** > **Display** or **Settings** > **VR Performance**) to minimum and see if that improves performance on your side.
 
-As a last resort, you can disable the Asset Merges (X.X - Asset Merge - XXXXX) at the end of the left panel in MO2, under the `Compiled Assets` category. This will improve performance if your issue is VRAM related, at the cost of losing most texture replacers and potentially causing some objects to show up as purple since they have no texture anymore.
+As a last resort, you can disable the Asset Merges (**X.X - Asset Merge - XXXXX**) at the end of the left panel in MO2, under the `Compiled Assets` category. This will improve performance if your issue is VRAM related, at the cost of losing most texture replacers and potentially causing some objects to show up as purple since they have no texture anymore.
 
 ### Q.10) OK, I got how to increase performance, but what if I want to decrease it? I’ve got a good GPU, I wanna push it more!!
-An easy “fix” for your high fps is to just install Scenery ENB and disable features until you reach a good compromise for your gameplay.
-
-If you still have too high a framerate, consider increasing Super Sampling, increasing the fade sliders or using the INI tool to lower the setting for grass density, so you have denser grass.
+Go into the INI Configurator (launch from MO2) and look for `iMinGrassSize`, set that to 20, and close the configurator. Now add an ENB (I recommend Cabbage, but you'll have to lower the brightness in-game) and increase the fade sliders under **Settings** > **VR Performance** as high as you can, and you're set! If you still have too high a framerate, consider increasing Super Sampling.
 
 ### Q.11) How do I sell my stuff? / I can't filter items in my inventory?
 Toggle trade direction
