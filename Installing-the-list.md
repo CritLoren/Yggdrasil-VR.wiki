@@ -5,7 +5,7 @@
 Open the Wabbajack executable you downloaded earlier (it might update, be patient). Once it has loaded go to `Browse Modlists` search for `Yggdrasil VR`.
 
 ### Manual Download
-If you’re having issues or would rather use a mirror, you can [download the modlist installer manually](https://build.wabbajack.org/authored_files/direct_link/Yggdrasil%20VR.wabbajack_42344f86-1e11-4e3c-92ae-8f7ecd86ce49) and then in Wabbajack click `Install from Disk`, navigate to the downloaded `Yggdrasil VR.wabbajack` file then click the `Open` button.
+If you’re having issues or would rather use a mirror, you can [download the modlist installer manually](https://build.wabbajack.org/authored_files/direct_link/Yggdrasil%20VR.wabbajack_19369788-7789-4a4c-8076-8fe1ba63d3fb) and then in Wabbajack click `Install from Disk`, navigate to the downloaded `Yggdrasil VR.wabbajack` file then click the `Open` button.
 
 ## The Installation
 After loading into the installer, the following screen should be displayed:
