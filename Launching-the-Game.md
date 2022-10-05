@@ -6,7 +6,14 @@ If you want to add Yggdrasil to your Oculus Dashboard or Steam VR games, you'll 
 
 ## Performance tips
 ### Oculus HMDs
-If you're playing with an Oculus HMD, I highly recommend you set up [Open Composite](https://cdn.discordapp.com/attachments/819223850394320959/914299042253668452/OpenComposite.zip), it will give you 10-20fps by skipping Steam VR entirely. The list is set up to work with Open Composite out of the box, so it's just a matter of extracting the zip from before into a folder on your system and setting that up. For more information check out [the app's own readme](https://gitlab.com/znixian/OpenOVR). Open Composite is not compatible with Virtual Desktop, but it does work with Airlink.
+If you're playing with an Oculus HMD, you have 3 mutually-exclusive options:
+#### 1. [Oculus Killer](https://github.com/OpenOculus/OculusKiller)
+> basically disables Oculus' software outside of basic updates and the like, but you need to reapply it every update and it only works wired as far as I've heard; best paired with VR FPS Stabilizer;
+#### 2. [Open Composite](https://gitlab.com/znixian/OpenOVR/-/tree/master) ([Mirror](https://cdn.discordapp.com/attachments/819223850394320959/914299042253668452/OpenComposite.zip))
+**Open VR version only, ignore the obsolete remark on the github page, the new Open XR version does ***not*** work with Skyrim VR and you ***will*** get issues. You've been warned.**
+> does the same thing as Oculus Killer, but the other way around - it makes it so all Steam VR calls go to Oculus instead, but you can't get overlays, VR FPS stabilizer and quite a few games to work with it. The list is set up to work with Open Composite out of the box, so it's just a matter of extracting the zip from before into a folder on your system and setting that up. For more information check out [the app's own readme](https://gitlab.com/znixian/OpenOVR);
+#### 3. [Virtual Desktop](https://www.vrdesktop.net)
+> less performance improvement, but less of a hassle to set up, you do have to pay for it though.
 
 ### Non-Oculus HMDs
 If you're not playing with an Oculus HMD, or simply prefer to use Steam VR you’re going to want to start up Steam VR the same as you usually do and wait until you load into either Steam VR Home (Which, by the way, I recommend disabling. It will improve performance, since it's usually kept in memory even while playing) or into an Empty Loading environment, this will depend on how you have Steam VR setup on your system.
