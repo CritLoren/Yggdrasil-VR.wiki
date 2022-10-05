@@ -10,7 +10,7 @@ If you're playing with an Oculus HMD, you have 3 mutually-exclusive options:
 #### 1. [Oculus Killer](https://github.com/OpenOculus/OculusKiller)
 > basically disables Oculus' software outside of basic updates and the like, but you need to reapply it every update and it only works wired as far as I've heard; best paired with VR FPS Stabilizer;
 #### 2. [Open Composite](https://gitlab.com/znixian/OpenOVR/-/tree/master) ([Mirror](https://cdn.discordapp.com/attachments/819223850394320959/914299042253668452/OpenComposite.zip))
-**Open VR version only, ignore the obsolete remark on the github page, the new Open XR version does ***not*** work with Skyrim VR and you ***will*** get issues. You've been warned.**
+**Open VR version only, ignore the deprecated remark on the github page, the new Open XR version does ***not*** work with Skyrim VR and you ***will*** get issues. You've been warned.**
 > does the same thing as Oculus Killer, but the other way around - it makes it so all Steam VR calls go to Oculus instead, but you can't get overlays, VR FPS stabilizer and quite a few games to work with it. The list is set up to work with Open Composite out of the box, so it's just a matter of extracting the zip from before into a folder on your system and setting that up. For more information check out [the app's own readme](https://gitlab.com/znixian/OpenOVR);
 #### 3. [Virtual Desktop](https://www.vrdesktop.net)
 > less performance improvement, but less of a hassle to set up, you do have to pay for it though.
