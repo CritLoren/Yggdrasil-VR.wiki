@@ -30,7 +30,7 @@ There are multiple methods to do this, my suggested method might seem a bit tedi
 ## The theory
 What we'll be doing is splitting mods by categories or common themes, say all armour and weapon mods go into a merge called "Equipment Merge", Landscape edits go into a "Landscape Edits Merge", and if you have quite a few patches for a specific mod, they go into their own merge (say, a "Sunhelm Merge" for all sunhelm patches). The idea is to segment the mods in such a way that there isn't going to be a lot of conflict between them all, and if there is, there's a clear winner on which merge should be hosting any patches because of scoping (say you have a patch merge for a city overhaul mod, and that conflicts with the landscape Edits merge; due to the scope of the city merge being more specific the City Overhaul merge should be the merge to hold any patches made against the Landscape Edits merge, and not the other way around).
 
-## General Pointers
+## General pointers
 There are a few general pointers I recommend for ordering your merges, and categorizing the mods:
  - Try to limit the amount of mods with navmeshes you're merging, they're a bit annoying to deal with;
  - Think in terms of conflict likeliness for your merge order: due to how conflicts work in the Creation Engine, anything that places an item in the world will be overriding the records for the cell it's in and the worldspace, so it'll have many conflicts based on that, so you probably want to have your Landscape Edits merge a bit later in the order. If this is a bit hard to grasp, don't worry too much, come back once you've gone through your conflicts list once or twice and it might make more sense after;
@@ -79,11 +79,11 @@ Now, this system does have the flaw that if you change something in Merge 1, you
 > **For Yggdrasil VR users:**
 > If you're using an existing merge, you'll need to go in MO2 under `Tools` > `Tool Plugins`, open `Merge Plugins Hide` then right click the entry for the merge you want to edit, and select "Enable Plugins".
 
-## Conflict Resolution
+## Conflict resolution
 Now it's time for the fun spreadsheet stuff! If you haven't checked for conflicts before, follow [the following guide](https://github.com/LivelyDismay/Learn-To-Mod/blob/58b4e895fd7885a0bd703b3b86685961d479fd2e/lessons/Conflict%20Basics.md) and make sure any patches you make are named semantically, for your own sanity (I usually follow the rule of `<override winner> - <override loser> patch`).
 
 
-## Building the Merge
+## Building the merge
 Once you're finished with all the patches, it's time to get into zMerge, make a new merge, select all the mods to be included in the merge (don't tick any masters, just the mods is fine), make sure the Merge Method is set to Clobber, the "Use game load order" under the `Load Order` tab is ticked (and double check that it's the same order, if it isn't the Profile Redirector plugin is not working correctly), and the same goes for the "Extract BSA" option under the `Data` tab. **Do not use the "Copy Assets" option, that can be a bit glitchy and copy over .esp files as well**. If you want to copy any loose files, bsa pack them before merging, the "Extract BSA" option will then take care of them for you. For merge names I usually set the merge folder name to `<current modlist version> - <merge name>` and the filename to `Merge - <merge name>`. Do not confuse the two and accidentally put a version name in the esp name, or you're in for a rough time when you need to update the merge and a subsequent patch in another match is looking for "1.0.1 - Schlong of Skyrim Patches.esp"
 
 > **The reasoning for each of these is as follows:**
