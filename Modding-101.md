@@ -82,7 +82,7 @@ Now, this system does have the flaw that if you change something in Merge 1, you
 Now it's time for the fun spreadsheet stuff! If you haven't checked for conflicts before, follow [the following guide](https://github.com/LivelyDismay/Learn-To-Mod/blob/58b4e895fd7885a0bd703b3b86685961d479fd2e/lessons/Conflict%20Basics.md) and make sure any patches you make are named semantically, for your own sanity (I usually follow the rule of `<override winner> - <override loser> patch`).
 
 
-## Building the merge
+## Setting up the merge
 Once you're finished with all the patches, it's time to get into zMerge, make a new merge, select all the mods to be included in the merge (don't tick any masters, just the mods is fine), make sure the Merge Method is set to Clobber, the "Use game load order" under the `Load Order` tab is ticked (and double check that it's the same order, if it isn't the Profile Redirector plugin is not working correctly), and the same goes for the "Extract BSA" option under the `Data` tab. **Do not use the "Copy Assets" option, that can be a bit glitchy and copy over .esp files as well**. If you want to copy any loose files, bsa pack them before merging, the "Extract BSA" option will then take care of them for you. For merge names I usually set the merge folder name to `<current modlist version> - <merge name>` and the filename to `Merge - <merge name>`. Do not confuse the two and accidentally put a version name in the esp name, or you're in for a rough time when you need to update the merge and a subsequent patch in another match is looking for "1.0.1 - Schlong of Skyrim Patches.esp"
 
 > **The reasoning for each of these is as follows:**
@@ -90,8 +90,8 @@ Once you're finished with all the patches, it's time to get into zMerge, make a 
 > - "Use game load order" means it's going to use the exact same load order from your list, this means that you'll be sure that any load order changes you've made in MO2 will follow through here, especially useful when adding mods to a merge;
 > - "Extract BSA" is needed to make sure BSA packed assets are still being loaded after the original mods are hidden.
 
-## You can now build the merge!
-After it's built, close zMerge, ***switch to the main profile, away from the Merge 1 profile*** and in MO2 tick the merge in the left panel, then from under `Tools` > `Tool Plugins` open `Merge Plugins Hide` then right click the freshly made merge and select "Disable Plugins". After closing the Merge Plugins Hide window your `Plugins` tab to the right should have a load order devoid of the merged plugins, similar to the following example:
+## Building the merge
+You can now build the merge! After it's built, close zMerge, ***switch to the main profile, away from the Merge 1 profile*** and in MO2 tick the merge in the left panel, then from under `Tools` > `Tool Plugins` open `Merge Plugins Hide` then right click the freshly made merge and select "Disable Plugins". After closing the Merge Plugins Hide window your `Plugins` tab to the right should have a load order devoid of the merged plugins, similar to the following example:
 
 <pre>┌ Game ESMs
 ├ Other Mods
