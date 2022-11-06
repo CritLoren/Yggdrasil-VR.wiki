@@ -8,7 +8,7 @@ For the purposes of this guide I shall be assuming you use Mod Organizer 2. If y
 # I. Setting things up
 Now that we've gone through that, let's start setting some things up.
 
-> **For Yggdrasil VR users**
+> **For Yggdrasil VR users:**
 > If you're on Yggdrasil VR some of these are already downloaded and set up, namely steps 1 and 2, I cannot confirm if it's the case for the others though, especially depending on what version you're modifying, so do follow up on these and double check.
 
 1. Download [zEdit](https://github.com/z-edit/zedit/releases/latest) and [xEdit](https://github.com/TES5Edit/TES5Edit/releases) (I usually go for the pre-release on this one because it's light years ahead in terms of fixes) and put them in a folder, I usually put my stuff in `MO2/Tools` where it gets its own folder if it doesn't have one already. You can also download Wrye Bash and Mator Smash, but throughout this guide I will be advising against their usage, not because they're bad, but because it's safer, more educational and better to method patch (I will be describing what that means later). We'll be using zEdit's zMerge functionality for merging, and xEdit for the important part, conflict checking. After getting everything ready there, add them to the Executables list in Mod Organizer 2 - for zEdit use `-appMode="merge" -profile="Skyrim VR"` in the `Arguments` field, and for xEdit use `-tes5vr -pseudoESL`; the -pseudoESL flag is very important for being able to load the entire load order when you're conflict checking (no, it doesn't make Skyrim VR allow more than 255 esps).
