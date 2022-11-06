@@ -5,6 +5,8 @@ So, you want to modify Yggdrasil VR (or a different list and have found your way
 
 For the purposes of this guide I shall be assuming you use Mod Organizer 2. If you don't know how, [Lively has a really useful guide on how to get started](https://github.com/LivelyDismay/Learn-To-Mod/blob/58b4e895fd7885a0bd703b3b86685961d479fd2e/lessons/Introduction%20to%20MO2.md). You can probably still follow some of these steps if you use Vortex, but I have no knowledge of how things work in Vortexland so I cannot provide any help with that nor can I confirm that these steps work 1:1 with that. I will also be skipping any steps to do with filtering through mods (don't download mods that make radical changes from new authors) sorting your load order and downloading patches (look into the mods you use in their `Requirements` tab on their nexus page, you can usually see mods that have patches for your mod among the `Mods requiring this file` category).
 
+There are multiple methods to do this, my suggested method might seem a bit tedious (as it's devoid of any automation like Wrye Bash or Smash Patch and it's all manual), but it's also quite thorough and gets you to know your list of mods on a more intimate level, but it's not necessarily the best for everyone, and you're welcome to come up with your own (and let me know as well, in case it's more efficient!).
+
 # I. Setting things up
 Now that we've gone through that, let's start setting some things up.
 
@@ -21,14 +23,14 @@ Now that we've gone through that, let's start setting some things up.
 After setting all of those plugins up, it's time to install some mods, organise them and check them for conflicts (this process is called Conflict Resolution, or CR for short - I'll be using this term a lot). As I've previously mentioned, it's up to you to filter through what mods you'll be adding, I will not be teaching you proper etiquette for that (and it's more of a thing you pick up over time really anyway). After installing your moods, place them in some appropriately named categories in the left list (if there aren't any yet, or none of them fit, just make a new separator).
 
 # II. Planning your merges
-## Disclaimer
-There are multiple methods to do this, my suggested method might seem a bit tedious (as it's devoid of any automation like Wrye Bash or Smash Patch and it's all manual), but it's also quite thorough and gets you to know your list of mods on a more intimate level, but it's not necessarily the best for everyone, and you're welcome to come up with your own (and let me know as well, in case it's more efficient!).
-
 > **For Yggdrasil VR users**
 > Yggdrasil VR already follows a similar structure, so you don't need to set any of this up - nevertheless it should be a good read to understand the logic behind the existing merges.
 
 ## The theory
 What we'll be doing is splitting mods by categories or common themes, say all armour and weapon mods go into a merge called "Equipment Merge", Landscape edits go into a "Landscape Edits Merge", and if you have quite a few patches for a specific mod, they go into their own merge (say, a "Sunhelm Merge" for all sunhelm patches). The idea is to segment the mods in such a way that there isn't going to be a lot of conflict between them all, and if there is, there's a clear winner on which merge should be hosting any patches because of scoping (say you have a patch merge for a city overhaul mod, and that conflicts with the landscape Edits merge; due to the scope of the city merge being more specific the City Overhaul merge should be the merge to hold any patches made against the Landscape Edits merge, and not the other way around).
+
+> **For Yggdrasil VR users**
+> Yggdrasil VR already follows a similar structure, so you don't need to set any of this up - nevertheless it should be a good read to understand the logic behind the existing merges.
 
 ## General pointers
 There are a few general pointers I recommend for ordering your merges, and categorizing the mods:
