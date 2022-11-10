@@ -87,3 +87,6 @@ By default, I have configured it to only manage dialogue. This choice was made b
 
 ### Q.21) Is it safe to add X?
 No idea, but considering how complex this modlist is I won't be offering support for adding/removing mods nor will I offer support if you encounter any problems after, unless you can replicate them on a fresh Yggdrasil VR install. If you're fine with that, you might want to look into [Lively's Learn to Mod wiki](https://github.com/LivelyDismay/Learn-To-Mod/wiki). You'll want to disable all mods from the bottom to the Synthesis patch, Synthesis patch included, add your mod somewhere there, do conflict checking in xEdit and make a separate patch that you'll load right after, then run Synthesis and reenable the rest of the mods after. Don't ask me for more info on this.
+
+### Q.22) I don't want to, or am physically unable to crouch, how do I make it go back to vanilla?
+Disable "Auto Sneak and Jump VR" from under `Optional Mods` in MO2, then in-game go into the VRIK MCM, set the crouch height offset to -20, and adjust from there if your character's body clips weirdly into the camera when they're crouching.
