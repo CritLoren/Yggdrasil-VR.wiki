@@ -5,15 +5,66 @@ Due to how MO2 works, you will have to launch Yggdrasil through it every time yo
 If you want to add Yggdrasil to your Oculus Dashboard or Steam VR games, you'll want to find a way to add a custom shortcut, then point it at `MO2 - Yggdrasil VR.exe` and in the launch options / arguments screen add in `"moshortcut://:Launch Yggdrasil VR"`, with the quotation marks.
 
 ## Performance tips
-### Oculus HMDs
+### General Tips
+#### 1. Make sure you installed Yggdrasil VR on an SSD;
+Preferably not your system one, though that is still better than an HDD. I'm sorry but Hard Drives won't be fast enough for this modlist, or likely any others except the lightest of them all.
+> You don't have to have both the installed list and downloads on the same drive, you can set the download folder on an HDD and even delete it afterwards. You will need to redownload it all if you need to reinstall/update however.
+
+#### 2. Make sure your system is up to date;
+**Settings** > **Update & Security** > **Windows Update**
+
+![image](https://user-images.githubusercontent.com/22298459/204917475-c9d90fe4-08de-4821-9d0f-921c95d50370.png)
+
+#### 3. Make sure your Graphics Drivers are up to date;
+
+![image](https://user-images.githubusercontent.com/22298459/204917692-6c706eba-e67c-4023-bcb9-e302219f8472.png)
+
+#### 4. Toggle Gaming Mode;
+**Settings** > **Gaming** > **Game Mode**
+> Try switching it on/off to see if it changes your performance much
+
+![image](https://user-images.githubusercontent.com/22298459/204915683-b1f630a5-238b-4714-8a46-ebf0c0ddd994.png)
+
+#### 5. Disable Hardware-accelerated GPU scheduling;
+**Settings** > **System** > **Display** > **Graphics**
+
+![image](https://user-images.githubusercontent.com/22298459/204916177-7e3ce997-b71b-4989-be22-05b3677aab27.png)
+
+#### 6.a) Adjust your Supersampling;
+You want this as low as you can muster, within reason and preference - lowering it to 80% of your base HMD should be plenty. Look for signs of blurry text and loss of detail;
+
+![image](https://user-images.githubusercontent.com/22298459/204919214-5b84a8bd-6868-463a-854d-a134ae33d53d.png)
+
+#### 6.b) (WIRELESS) Adjust your Bitrate;
+You want this as low as you can muster, within reason and preference. Look for signs of blotchiness, visual artifacts and loss of detail;
+
+![image](https://user-images.githubusercontent.com/22298459/204919637-7943dd28-17ff-48f7-af4a-adc0707cee13.png)
+
+#### 6.c) Play via cable (if you're currently playing wirelessly)
+If after adjusting your Supersampling and bitrate you're still noticing performance issues, see if using a cable helps.
+
+#### 7. Disable any sort of "Home" in your software of choice;
+> You need to enable **Advanced Settings** in Steam VR for the option to be available
+
+![image](https://user-images.githubusercontent.com/22298459/204920432-0a63f206-d62f-40fa-a376-7d916a6f1eda.png)
+
+#### 8. Set up [VR Performance Toolkit](https://github.com/fholger/vrperfkit);
+You'll need to restore the original openvr_api.dll file by using Steam's **Verify Integrity** first.
+
+#### 9. Lower the fade sliders in-game;
+**Settings** > **VR Performance**
+
+#### 10. (ADVANCED) Switch to Windows 10 LTSC;
+This is quite an advanced process, but if nothing else helps and you really want to improve VR performance (especially if you also switched to Windows 11 but noticed a big downgrade in performance, even with all the changes above) I'd recommend switching to Win 10 LTSC. It has way fewer background tasks and in my case it has brought VR performance back from a stuttering mess to buttery smooth in all of my VR games. Results may vary and I'm not responsible if you ended up bricking your PC or losing precious files from this.
+
+### Oculus Specific
 If you're playing with an Oculus HMD, you have 3 mutually-exclusive options:
 #### 1. [Oculus Killer](https://github.com/OpenOculus/OculusKiller)
-> basically disables Oculus' software outside of basic updates and the like, but you need to reapply it every update and it only works wired as far as I've heard; best paired with VR FPS Stabilizer;
-#### 2. [Virtual Desktop](https://www.vrdesktop.net)
+> basically disables Oculus' software outside of basic updates and the like, but you need to reapply it every update and it only works wired as far as I've heard; best paired with [VR FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/31392);
+#### 2. [Open Composite](https://github.com/Kvitekvist/FUS/raw/main/openvr_api.dll)
+> the opposite of Oculus Killer (therefore incompatible), it forces Skyrim VR (and other games, though compatibility will vary) to run in Oculus mode, this yields much better performance than Oculus Killer but expect a buggy dash, no compatibility with some mods (VR FPS Stabilizer and Mage VR, though neither is preinstalled on Yggdrasil VR) and poor compatibility with other games;
+#### 3. [Virtual Desktop](https://www.vrdesktop.net)
 > less performance improvement, but less of a hassle to set up, you do have to pay for it though.
-
-### Non-Oculus HMDs
-If you're not playing with an Oculus HMD, or simply prefer to use Steam VR you’re going to want to start up Steam VR the same as you usually do and wait until you load into either Steam VR Home (Which, by the way, I recommend disabling. It will improve performance, since it's usually kept in memory even while playing) or into an Empty Loading environment, this will depend on how you have Steam VR setup on your system.
 
 ## Booting into Skyrim
 You are now ready to use your new modded Skyrim VR setup! You can either open your Steam VR menu and switch to your Virtual Desktop View or take off your headset and manually use your monitor and mouse to click the “Run” button in MO2, making sure that Yggdrasil VR is the selected option.
