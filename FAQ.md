@@ -27,19 +27,7 @@ What you want is the **VRIK Selfie mode**, You can turn the feature on in the VR
 To purchase things interact directly with the item via Grip/A. Using HIGGS to loot (over the shoulder) or use/eat them (putting them in your mouth) will count as a crime.
 
 ### Q.9) I'm having poor performance, how can I increase it?
-If you're playing from an HDD, I am sorry to say that there's not much to do. Skyrim VR is just very demanding when it comes to drive read/writes and no matter how much optimization I do, it'll still stutter. If you can't afford an SSD and would still like to play, look at the low performance tips down below:
-
-1. Lower the Super Sampling, especially if you're using a Quest 2. **Do not use the in-game slider**, instead use the relevant steps below:
-
-1a. If you're using Virtual Desktop, then you need to go into Steam VR's settings, go to Video, click "Per-Application" settings, chose Skyrim VR then make sure that the SS is set to about 1400x1400 to 1500x1500 (doesn't have to be exact, just shoot for that), that will fix the rendering issues.
-
-1b. If you're using Oculus Air set the resolution in the Oculus Debug tool to 0.8 or 0.9 and ALSO get Open Composite, this will GREATLY improve game performance AND as a result perceived clarity. It is however not compatible with MageVR (not included in the list), VR FPS Stabilizer (also not included in the list) and Virtual Desktop (use with Oculus Air Link instead).
-
-2. If you have an NVIDIA GPU, update to version 471 of the driver.
-
-3. Lower the fade sliders (**Settings** > **Display** or **Settings** > **VR Performance**) to minimum and see if that improves performance on your side.
-
-As a last resort, you can disable the Asset Merges (**X.X - Asset Merge - XXXXX**) at the end of the left panel in MO2, under the `Compiled Assets` category. This will improve performance if your issue is VRAM related, at the cost of losing most texture replacers and potentially causing some objects to show up as purple since they have no texture anymore.
+Check the [Performance Tips](https://github.com/CritLoren/Yggdrasil-VR/wiki/Launching-the-Game#performance-tips) section.
 
 ### Q.10) OK, I got how to increase performance, but what if I want to decrease it? I’ve got a good GPU, I wanna push it more!!
 Go into the INI Configurator (launch from MO2) and look for `iMinGrassSize`, set that to 20, and close the configurator. Now add an ENB (I recommend Cabbage, but you'll have to lower the brightness in-game) and increase the fade sliders under **Settings** > **VR Performance** as high as you can, and you're set! If you still have too high a framerate, consider increasing Super Sampling.
