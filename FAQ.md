@@ -45,7 +45,7 @@ Fast scrolling
 If you have a lot of items to scroll through, try moving one of your sticks to the full extent in the direction you want to scroll, then move your other stick in the same direction slowly until you find a sweet spot where the scrolling speeds up drastically. It may take a few tries to get it right.
 
 ### Q.12) I'm confused about the controls/How do I X?
-![Narsil Bindings for VR](https://staticdelivery.nexusmods.com/mods/1704/images/61282/61282-1641330388-611918414.png)
+![Bindings](https://user-images.githubusercontent.com/22298459/205411593-c4da87cb-39be-4adc-bc15-a853f2490700.jpg)
 
 If the controls are somehow too confusing or get in the way, you can disable Narsil Bindings in the optional mods section in MO2 and that'll default to the VRIK bindings.
 
