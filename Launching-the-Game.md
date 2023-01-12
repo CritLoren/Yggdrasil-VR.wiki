@@ -16,7 +16,9 @@ Preferably not your system one, though that is still better than an HDD. I'm sor
 ![image](https://user-images.githubusercontent.com/22298459/204917475-c9d90fe4-08de-4821-9d0f-921c95d50370.png)
 
 #### 3. Make sure your Graphics Drivers are up to date;
-
+Nvidia:
+![image](https://user-images.githubusercontent.com/22298459/212186429-c49fbc63-ac99-4915-ac72-fc1e6c061893.png)
+AMD:
 ![image](https://user-images.githubusercontent.com/22298459/204917692-6c706eba-e67c-4023-bcb9-e302219f8472.png)
 
 #### 4. Toggle Gaming Mode;
