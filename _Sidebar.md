@@ -3,7 +3,7 @@
 
 ## General Knowledge
 - [About](https://github.com/CritLoren/Yggdrasil-VR#readme)
-- [FAQ](https://github.com/CritLoren/Yggdrasil-VR/wiki/FAQ)
+- [Frequently Asked Questions](https://github.com/CritLoren/Yggdrasil-VR/wiki/FAQ)
 - [Discord](https://discord.gg/CKrfyPmZ8H)
 - [Gameplay Tips](https://github.com/CritLoren/Yggdrasil-VR/wiki/Gameplay-Tips)
 - [Patreon](https://www.patreon.com/crithion)
