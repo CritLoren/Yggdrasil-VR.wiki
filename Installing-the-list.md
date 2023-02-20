@@ -25,7 +25,7 @@ Once Wabbajack has finished installing, the screen will look similar to the scre
 ### If it all went well, you can now safely close Wabbajack and move onto [copying the `Game Folder Files` ‣](https://github.com/m-vlad/Yggdrasil-vr/wiki/The-Last-Steps#copying-the-game-folder-files)
 
 
-If the install failed however, check that:
-1. You have completed **all** the steps in [Initial Preparations](https://github.com/m-vlad/Yggdrasil-vr/wiki/Initial-Preparations) correctly;
-2. You have enough space on your drive(s);
+If the install failed however:
+1. Re-read through **all** the steps in [Initial Preparations](https://github.com/m-vlad/Yggdrasil-vr/wiki/Initial-Preparations) and make sure you've completed everything that applies;
+2. Check that you have enough space on your drive(s), particularly in the middle of the install, as the `X:\Yggdrasil VR\` folder can increase in size as the app is extracting and patching things;
 Then restart your PC and try again. If you're still encountering issues, try using the last _Wabbajack 2.5_ version by downloading the zip from [here](https://github.com/wabbajack-tools/wabbajack/releases/tag/2.5.3.28), extracting it into a folder of your choice and running the `Wabbajack.exe` file from there; choose ***Install from Disk*** when prompted and open the `Yggdrasil VR.wabbajack` file, then choose the same folders as before and try the install again. If it's still not working, [join the Discord and search for your issue, if there isn't one open a thread in the #setup-issues channel](https://discord.gg/BEUkAchJGW).
