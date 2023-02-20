@@ -36,7 +36,7 @@ Open the **Windows Security** app, and under **Virus and Threat Protection** go 
 ![image](https://user-images.githubusercontent.com/22298459/180663687-8d2e8e5d-4b3b-4d33-819a-40e75cb56761.png)
 
 ## Virtual Memory
-- You should also make sure that your memory (RAM + Pagefile) is at least **30GB**. If it's not, do the following steps:
+- You should also make sure that your memory (RAM + Pagefile) is at least **40GB**. If it's not, do the following steps:
    1. Press Windows + R on your keyboard and enter `sysdm.cpl ,3`
    2. Under the `Performance` section, press `Settings`
    3. Go to the `Advanced` tab at the top, and at the `Virtual memory` section press `Change...`
