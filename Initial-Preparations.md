@@ -17,10 +17,10 @@ And make sure you have undeployed any Vortex installations to your Skyrim VR fol
 3. Create an empty folder on the root of the same drive you installed Skyrim VR on. Here is an example of how the path would look like: `X:/Yggdrasil VR/`
 This is where you will point the Wabbajack Installer’s Installation Location.
 
-If you don't have enough storage on the drive to have both the install and the downloads, or simply want to have the files stored somewhere else you may want to create a MO2 VR Downloads folder on another drive (like a storage HDD; the downloads drive's speed does not matter past the installation). That drive needs to have at least as much free space as mentioned at the top of this page.
+If you don't have enough storage on the drive to have both the install and the downloads, or simply want to have the files stored somewhere else you may want to create a MO2 VR Downloads folder on another drive (like a storage HDD; the downloads drive's speed does not matter past the installation). That drive needs to have at least as much free space as mentioned on the Wabbajack modlist card.
 
 # Skyrim's Own Initialisation
-Before we launch Wabbajack and proceed with the install, you need to launch Skyrim VR directly from Steam at least once before moving any further. This will decrypt your newly installed game files and create the registry entries needed for Wabbajack to locate your game install. **This is a mandatory step**. It's recommended, if you haven't played Skyrim VR before, to get accustomed to the gameplay (but not the controls necessarily) of this title.
+Before we launch Wabbajack and proceed with the install, you need to launch Skyrim VR directly from Steam at least once before moving any further. This will decrypt your newly installed game files and create the registry entries needed for Wabbajack to locate your game install. **This is a mandatory step**. It's recommended, if you haven't played Skyrim VR before, to get accustomed to the gameplay (but not the controls necessarily) before continuing on - that means playing through the base tutorial.
 
 # Stability Fixes
 ## General Fixes
