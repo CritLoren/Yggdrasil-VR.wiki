@@ -50,7 +50,7 @@ If you have a lot of items to scroll through, try moving one of your sticks to t
 If the controls are somehow too confusing or get in the way, you can disable Narsil Bindings in the optional mods section in MO2 and that'll default to the VRIK bindings.
 
 ### Q.13) I’m getting lost too often without the vanilla map/I don’t like Navigate VR.
-If you're finding it hard to find your destination, get the clairvoyance spell. If you feel like this is not for you, scroll to the **Optional Mods** category in MO2 and enable *Re-enable Vanilla Map*. If you want to keep using the maps but need to use the full map for any reason (Northpoint for example doesn't have a map to buy) there is however a gesture done by hold pressing the stick on your left hand, then moving your hand in a down and back up motion fast (you’ll feel a vibration). This opens the vanilla world map.
+If you're finding it hard to find your destination, get the clairvoyance spell. If you feel like this is not for you, scroll to the **Optional Mods** category in MO2 and enable *Re-enable Vanilla Map*. If you want to keep using the maps but need to use the full map for any reason (VIGILANT for example doesn't have a map to buy) there is however a gesture done by hold pressing the stick on your left hand, then moving your hand in a down and back up motion fast (you’ll feel a vibration). This opens the vanilla world map.
 
 ### Q.14) I’m clipping through walls out of a sudden/I'm stuck and I want a way to get out!
 You might’ve accidentally triggered the `TCL` gesture (used for debugging and “creative gameplay”). Hold press the `stick` on your right controller and in one motion push it forward and then back, then release the stick to toggle the command on or off.
