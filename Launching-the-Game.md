@@ -7,8 +7,7 @@ If you want to add Yggdrasil to your Oculus Dashboard or Steam VR games, you'll 
 ## Performance tips
 ### General Tips
 #### 1. Make sure you installed Yggdrasil VR on an SSD;
-Preferably not your system one, though that is still better than an HDD. I'm sorry but Hard Drives won't be fast enough for this modlist, or likely any others except the lightest of them all.
-> You don't have to have both the installed list and downloads on the same drive, you can set the download folder on an HDD and even delete it afterwards. You will need to redownload it all if you need to reinstall/update however.
+Preferably not your system one, though that is still better than an HDD.
 
 #### 2. Make sure your system is up to date;
 **Settings** > **Update & Security** > **Windows Update**
@@ -51,7 +50,7 @@ If after adjusting your Supersampling and bitrate you're still noticing performa
 ![image](https://user-images.githubusercontent.com/22298459/204920432-0a63f206-d62f-40fa-a376-7d916a6f1eda.png)
 
 #### 8. Set up [VR Performance Toolkit](https://github.com/fholger/vrperfkit);
-You'll need to restore the original openvr_api.dll file by using Steam's **Verify Integrity** first.
+You'll need to restore the original `openvr_api.dll` file by using Steam's **Verify Integrity** first or deleting the current one and renaming the .bak file to remove `.bak` so it becomes a dll once again.
 
 #### 9. Lower the fade sliders in-game;
 **Settings** > **VR Performance**
@@ -71,20 +70,36 @@ If you're playing with an Oculus HMD, you have 3 mutually-exclusive options:
 ## Booting into Skyrim
 You are now ready to use your new modded Skyrim VR setup! You can either open your Steam VR menu and switch to your Virtual Desktop View or take off your headset and manually use your monitor and mouse to click the “Run” button in MO2, making sure that Yggdrasil VR is the selected option.
 
+> Here are the Narsil Bindings that the modlist uses, familiarize yourself with them before launching the game:
+![Bindings](https://user-images.githubusercontent.com/22298459/205411593-c4da87cb-39be-4adc-bc15-a853f2490700.jpg)
+
 ## In-Game Setup
 ### Main Menu & Character Creation
-Once you’ve booted to the Skyrim VR you will initially be floating in a black void as everything loads (Yggdrasil (the broken sword) might appear to be floating slightly below you somewhere. Don’t panic, this means that things are still loading). Eventually embers will appear and Yggdrasil and the main menu will pop into view directly in front of you.  
+Once you’ve booted to the Skyrim VR you will initially be floating in a black void as everything loads (Yggdrasil (the broken sword) might appear to be floating slightly below you somewhere. Don’t panic, this means that things are still loading). Eventually embers will appear and Yggdrasil and the main menu will pop into view directly in front of you.
 
-Now you just need to select `New Game` (Check [Narsil Bindings for VR](https://www.nexusmods.com/skyrimspecialedition/mods/61282) for the control scheme Yggdrasil uses) and wait for the Realm of Lorkhan to finish loading. Design your character as you’d prefer and then name yourself as usual (Look around for a keyboard if it looks like it's stuck asking you for a name). After choosing your name you'll be asked for your pronouns, and finally choosing a class. If at any point after pronouns the game freezes, restart the game and try again (not sure why this happens, it requires further investigation). The class doesn't limit what you can do, but it will provide a starting point and some boons depending on what you choose.
+> If you're getting a radial grey border effect, it sounds like you're using an AMD or Nvidia GPU older than 16XX, in which case you want to open the `openvr_mod.cfg` file in your Skyrim VR game folder, and under Foveated Rendering you want to set `"enabled"` to false.
+![image](https://user-images.githubusercontent.com/22298459/180659543-bae08697-7f71-440a-a4eb-a4bd2dc852ed.png)
+
+Now you just need to select **_New Game_** and wait for the Realm of Lorkhan to finish loading. Design your character as you’d prefer and then name yourself as usual (Look around for a keyboard if it looks like it's stuck asking you for a name).
+
+> If the game crashes at this step, you've set up the wrong Open Composite version, you need to use the one [linked above](https://github.com/Kvitekvist/FUS/raw/main/openvr_api.dll) and put that in your Skyrim VR folder.
+
+After choosing your name you'll be asked for your pronouns, and finally choosing a class. If at any point after pronouns the game freezes, restart the game and try again (not sure why this happens, it requires further investigation). The class doesn't limit what you can do, but it will provide a starting point and some boons depending on what you choose.
 
 ### VRIK & MCMs
 Once you’ve finalized your choices and given control of your character you’ll see a bunch of messages start popping up. These are the various mods and MCM menus initializing that you **MUST WAIT THROUGH** before leaving the Realm of Lorkhan. You'll know when this happens as a message will show up telling you it's done. If you're prompted for any input for mod initialization, press Yes.
 
-After you're done setting up the character, go into your `Magic` menu (`B` by default) and in the `Powers` tab select `Dragonborn Awakening`. Close the menu, and press the **Shout** button on your controller (`A` by default) to select if your character will be a dragonborn or not. If you haven't played Skyrim before, I'd recommend you choose **yes**, as choosing **no** will cut off a few quests preemptively, as you're just a regular person.
+After you're done setting up the character, go into your **_Magic_** menu (`B` by default) and in the **_Powers_** tab select **_Dragonborn Awakening_**. Close the menu, and press the **Shout** button on your controller (`A` by default) to select if your character will be a Dragonborn or not. If you haven't played Skyrim before, I'd recommend you choose **yes**, as choosing **no** will cut off a few quests preemptively, as you're just a regular person.
 
-Once you've chosen this, you can use the same Magic menu to equip the VRIK Calibration Power to recalibrate your height (make sure to deselect it after, otherwise you might accidentally trigger it).
+Once you've chosen this, you can use the same **_Magic_** menu to equip the **_VRIK Calibration Power_** to recalibrate your height (make sure to deselect it after, otherwise you might accidentally trigger it). Once you're done calibrating it I recommend opening the same menu and unequipping it, just so you don't accidentally trigger it while you're getting used to the controls.
+
+> If you chose to disable ***Auto Sneak and Jump VR*** in the last step, open the ***VRIK*** MCM menu by opening your **Settings** menu, go to the **Mod Configuration** entry and then you should find it near the bottom. Once there, look for a ***Height Offset** setting in relation to sneaking, set that to -20.
 
 ## The end of a trial & the beginning of a journey
+
+If you don't know where to go from the Realm of Lorkhan, or you haven't used this mod before, think of it as writing your character sheet in D&D. Make up a character concept, grab any equipment, spells or standing stones that feel fitting, then choose a shard close to a place that would make sense for them to start in. If you just want to start the main quest, you can go straight to Whiterun, or if you want it to make sense for your character go to Riverwood, and you'll hear townsfolk talk about the dragon attack on Helgen and how someone needs to do something.. Head over to Whiterun to report it to the Jarl then. ***Whatever you do, don't follow the first quest marker from the Realm, unless you want a (quite unfair) challenge!***
+
+> By default Yggdrasil VR removes the ***Map*** menu in favour of a paper map approach that encourages you to focus on your surroundings to know where you are. If you find that too hard to get into or too annoying to play with exit the game, and in MO2 scroll to the **Optional Mods** category and enable ***Re-enable Vanilla Map***. If you want to keep using the maps but need to use the full map for any reason (Vigilant for example doesn't have a map to buy) you can either look for a sign post and interact with it, or you can use the debug gesture done by hold pressing the stick on your left hand, then moving your hand in a down and back up motion fast (you’ll feel a vibration). Both of these open the vanilla map.
 
 Congratulations on finishing this installation! I bet it must've felt like a trial at points. And while this trial may have ended, your journey has just begun. Enjoy it, and [share your cool moments on the Discord](https://discordapp.com/channels/819223849769631785/857421531926888448)! If you'd like a head start on some mechanics that might be easy to miss, check out the [Gameplay Tips section](https://github.com/m-vlad/Yggdrasil-VR/wiki/Gameplay-Tips).
 
