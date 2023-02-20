@@ -70,14 +70,14 @@ If you're playing with an Oculus HMD, you have 3 mutually-exclusive options:
 ## Booting into Skyrim
 You are now ready to use your new modded Skyrim VR setup! You can either open your Steam VR menu and switch to your Virtual Desktop View or take off your headset and manually use your monitor and mouse to click the “Run” button in MO2, making sure that Yggdrasil VR is the selected option.
 
-> Here are the Narsil Bindings that the modlist uses, familiarize yourself with them before launching the game:
+> Here are the Narsil Bindings that the modlist uses, familiarize yourself with them before launching the game:  
 ![Bindings](https://user-images.githubusercontent.com/22298459/205411593-c4da87cb-39be-4adc-bc15-a853f2490700.jpg)
 
 ## In-Game Setup
 ### Main Menu & Character Creation
 Once you’ve booted to the Skyrim VR you will initially be floating in a black void as everything loads (Yggdrasil (the broken sword) might appear to be floating slightly below you somewhere. Don’t panic, this means that things are still loading). Eventually embers will appear and Yggdrasil and the main menu will pop into view directly in front of you.
 
-> If you're getting a radial grey border effect, it sounds like you're using an AMD or Nvidia GPU older than 16XX, in which case you want to open the `openvr_mod.cfg` file in your Skyrim VR game folder, and under Foveated Rendering you want to set `"enabled"` to false.
+> If you're getting a radial grey border effect, it sounds like you're using an AMD or Nvidia GPU older than 16XX, in which case you want to open the `openvr_mod.cfg` file in your Skyrim VR game folder, and under Foveated Rendering you want to set `"enabled"` to false.  
 ![image](https://user-images.githubusercontent.com/22298459/180659543-bae08697-7f71-440a-a4eb-a4bd2dc852ed.png)
 
 Now you just need to select **_New Game_** and wait for the Realm of Lorkhan to finish loading. Design your character as you’d prefer and then name yourself as usual (Look around for a keyboard if it looks like it's stuck asking you for a name).
