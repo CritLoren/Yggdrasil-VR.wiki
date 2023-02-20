@@ -17,7 +17,7 @@ After loading into the installer, the following screen should be displayed:
 3. If you’ve never used Wabbajack previously it will now open it’s internal browser and ask if you’d like to authorize it to use your **Nexus Mods** account. You need to log in & click **_Authorize_**.
 4. Wabbajack will now install most of the modlist for you (if you have Nexus Premium, otherwise have a TV show or something on, you'll need to watch something for the few hours you'll be clicking on **_Download_** buttons).
 
-***This can take anywhere from 2-12 hours depending on your computer’s specifications and internet speed. Be patient and let it do it’s work to completion!*** If, however, Wabbajack is stuck for more than 40 minutes on the same file, you can close and restart Wabbajack, then repeat the instructions above and it'll continue from where it left off.
+> ***This can take anywhere from 2-12 hours depending on your computer’s specifications and internet speed. Be patient and let it do it’s work to completion!*** If, however, Wabbajack is stuck for more than 40 minutes on the same file, you can close and restart Wabbajack, then repeat the instructions above and it'll continue from where it left off.
 
 
 Once Wabbajack has finished installing, the screen will look similar to the screenshot below.
