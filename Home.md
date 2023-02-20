@@ -1,6 +1,6 @@
 ![Yggdrasil VR](https://github.com/m-vlad/Yggdrasil-vr/blob/main/assets/smol-banner.png)
 
-This automated mod list installer will not give you a working game out of the box, please follow all steps in this guide before attempting to play. This process will take a few hours to install, though most of that time will be spent in the automated part of the list (automation depends on your nexus premium status).
+This automated mod list installer will not give you a working game out of the box, **please read everything carefully as missing one step could cause the install to fail or the game to be unstable**. This process will take a few hours to install, though most of that time will be spent in the automated part of the list (automation depends on your nexus premium status).
 
 Before we get started however, you will need the following:
 - [A legal copy of Skyrim VR](https://isthereanydeal.com/game/elderscrollsvskyrimvr/info/);
