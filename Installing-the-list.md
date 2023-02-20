@@ -2,18 +2,20 @@
 
 ## Downloading the Installer
 ### Gallery Download
-Open the Wabbajack executable you downloaded earlier (it might update, be patient). Once it has loaded go to `Browse Modlists` search for `Yggdrasil VR`.
+Open the Wabbajack executable you downloaded earlier (it might update, be patient). Once it has loaded go to **_Browse Modlists_** search for **_Yggdrasil VR_**.
 
 ### Manual Download
-If you’re having issues or would rather use a mirror, you can [download the modlist installer manually](https://build.wabbajack.org/authored_files/direct_link/Yggdrasil%20VR.wabbajack_19369788-7789-4a4c-8076-8fe1ba63d3fb) and then in Wabbajack click `Install from Disk`, navigate to the downloaded `Yggdrasil VR.wabbajack` file then click the `Open` button.
+If you’re having issues or would rather use a mirror, you can [download the modlist installer manually](https://build.wabbajack.org/authored_files/direct_link/Yggdrasil%20VR.wabbajack_19369788-7789-4a4c-8076-8fe1ba63d3fb) and then in Wabbajack click **_Install from Disk_**, navigate to the downloaded `Yggdrasil VR.wabbajack` file then click the **_Open_** button.
 
 ## The Installation
 After loading into the installer, the following screen should be displayed:
 ![Installer Preview](https://github.com/m-vlad/Yggdrasil-vr/blob/main/readme/installer-preview.jpg)
 
-Set the `Installation Location` field to the empty folder you were instructed to create earlier then (optionally) set the `Download Location` to the second folder you created on another storage drive (or leave it as it is if you haven't created one) and click the `▶` button when you're ready.
-
-If you’ve never used Wabbajack previously it will now open it’s internal browser and ask if you’d like to authorize it to use your **Nexus Mods** account. You need to log in & click `Authorize`. Wabbajack will now install most of the modlist for you (if you have Nexus Premium, otherwise, good luck clicking).
+1. Set the **_Installation Location_** field to the empty folder you were instructed to create earlier (hint: I referred to it as `X:\Yggdrasil VR\`)
+> If you did create a separate downloads folder, set the **_Download Location_** to the path of that folder, otherwise move on.
+2. Click the `▶` button when you're ready.
+3. If you’ve never used Wabbajack previously it will now open it’s internal browser and ask if you’d like to authorize it to use your **Nexus Mods** account. You need to log in & click **_Authorize_**.
+4. Wabbajack will now install most of the modlist for you (if you have Nexus Premium, otherwise have a TV show or something on, you'll need to watch something for the few hours you'll be clicking on **_Download_** buttons).
 
 ***This can take anywhere from 2-12 hours depending on your computer’s specifications and internet speed. Be patient and let it do it’s work to completion!*** If, however, Wabbajack is stuck for more than 40 minutes on the same file, you can close and restart Wabbajack, then repeat the instructions above and it'll continue from where it left off.
 
@@ -24,6 +26,6 @@ Once Wabbajack has finished installing, the screen will look similar to the scre
 
 
 If the install failed however, check that:
-1. You have completed the steps in [Initial Preparations](https://github.com/m-vlad/Yggdrasil-vr/wiki/Initial-Preparations) correctly;
-2. You have enough space on your drive;
-Then restart your PC and try again. If you're still encountering issues, make sure you installed Skyrim VR in English, and that a clean reinstall of it doesn't solve the issue. If it's still not working, [ask on the Discord in the #tech-support channel](https://discord.gg/BEUkAchJGW).
+1. You have completed **all** the steps in [Initial Preparations](https://github.com/m-vlad/Yggdrasil-vr/wiki/Initial-Preparations) correctly;
+2. You have enough space on your drive(s);
+Then restart your PC and try again. If you're still encountering issues, try using the last _Wabbajack 2.5_ version by downloading the zip from [here](https://github.com/wabbajack-tools/wabbajack/releases/tag/2.5.3.28), extracting it into a folder of your choice and running the `Wabbajack.exe` file from there; choose ***Install from Disk*** when prompted and open the `Yggdrasil VR.wabbajack` file, then choose the same folders as before and try the install again. If it's still not working, [join the Discord and search for your issue, if there isn't one open a thread in the #setup-issues channel](https://discord.gg/BEUkAchJGW).
