@@ -19,6 +19,6 @@ And make sure you have undeployed any Vortex installations to your Skyrim VR fol
 > If you have the 300gb free storage for this list, you can continue as is, however if you don't have enough storage on the drive, or simply want to have the less important files stored somewhere else you may want to create a `MO2 VR Downloads` folder on another drive (can be an HDD this time around).
 
 # Skyrim's Own Initialisation
-Before we launch Wabbajack and proceed with the install, you need to launch Skyrim VR directly from Steam at least once before moving any further. This will decrypt your newly installed game files and create the registry entries needed for Wabbajack to locate your game install. **This is a mandatory step**. It's recommended, if you haven't played Skyrim VR before, to get accustomed to the gameplay (but not the controls necessarily) before continuing on - that means playing through the base tutorial.
+Before we launch Wabbajack and proceed with the install, you need to launch Skyrim VR directly from Steam at least once before moving any further. This will decrypt your newly installed game files and create the registry entries needed for Wabbajack to locate your game install. **This is a mandatory step**.
 
 ### You're doing great so far! Let's actually [start downloading Yggdrasil VR ‣](https://github.com/m-vlad/Yggdrasil-vr/wiki/Installing-the-list#downloading-the-installer)
