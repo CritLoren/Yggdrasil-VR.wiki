@@ -1,3 +1,4 @@
+![Yggdrasil VR](https://github.com/m-vlad/Yggdrasil-vr/blob/main/assets/smol-banner.png)
 # Stability Fixes
 In order to remove as many outside causes for bugs and crashes, you **must** do the following:
 #### 1. Make sure your system is up to date;
