@@ -34,4 +34,4 @@ Navigate to `X:\Yggdrasil VR\` and open the `MO2 - Yggdrasil.exe` executable. If
 ![Installer Preview](https://github.com/m-vlad/Yggdrasil-vr/blob/main/readme/mo2.png)
 
 
-### You're almost there now, just a couple more things to do [in game and you're ready to go ‣](https://github.com/m-vlad/Yggdrasil-vr/wiki/Launching-the-Game#setting-up-a-shortcut)
+### You're almost there now, just [a couple more things to do and you're ready to go ‣](https://github.com/CritLoren/Yggdrasil-vr/wiki/Launching-the-Game#setting-up-a-shortcut)
