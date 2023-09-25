@@ -22,10 +22,16 @@ After loading into the installer, the following screen should be displayed:
 
 Once Wabbajack has finished installing, the screen will look similar to the screenshot below.
 ![Installer Preview](https://github.com/m-vlad/Yggdrasil-vr/blob/main/readme/install-complete.jpg)
-### If it all went well, you can now safely close Wabbajack and move onto [copying the `Game Folder Files` ‣](https://github.com/m-vlad/Yggdrasil-vr/wiki/The-Last-Steps#copying-the-game-folder-files)
-
 
 If the install failed however:
-1. Re-read through **all** the steps in [Initial Preparations](https://github.com/m-vlad/Yggdrasil-vr/wiki/Initial-Preparations) and make sure you've completed everything that applies;
+1. Re-read through **all** the steps in [Initial Preparations](https://github.com/m-vlad/Yggdrasil-vr/wiki/Initial-Preparations) and make sure you've completed everything that applies (especially the antivirus and pagefile ones!);
 2. Check that you have enough space on your drive(s), particularly in the middle of the install, as the `X:\Yggdrasil VR\` folder can increase in size as the app is extracting and patching things;
 Then restart your PC and try again. If you're still encountering issues, try using the last _Wabbajack 2.5_ version by downloading the zip from [here](https://github.com/wabbajack-tools/wabbajack/releases/tag/2.5.3.28), extracting it into a folder of your choice and running the `Wabbajack.exe` file from there; choose ***Install from Disk*** when prompted and open the `Yggdrasil VR.wabbajack` file, then choose the same folders as before and try the install again. If it's still not working, [join the Discord and search for your issue, if there isn't one open a thread in the #setup-issues channel](https://discord.gg/BEUkAchJGW).
+
+## Setting up MO2
+Now it’s time to open **Mod Organizer 2**. 
+Navigate to `X:\Yggdrasil VR\` and open the `MO2 - Yggdrasil.exe` executable. If you see a window talking about "setting up MO2 to handle nxm links", press **_Yes_**. Your MO2 window should look similar (though not identical) to the screenshot underneath:
+![Installer Preview](https://github.com/m-vlad/Yggdrasil-vr/blob/main/readme/mo2.png)
+
+
+### You're almost there now, just a couple more things to do [in game and you're ready to go ‣](https://github.com/m-vlad/Yggdrasil-vr/wiki/Launching-the-Game#setting-up-a-shortcut)
