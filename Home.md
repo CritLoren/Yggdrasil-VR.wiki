@@ -9,7 +9,7 @@ Before we get started however, you will need the following:
 - A downloaded copy of [Wabbajack](https://github.com/wabbajack-tools/wabbajack/releases/latest/download/Wabbajack.exe) which is to be placed in a folder by itself on the root of one of your drives (like `D:/Wabbajack/`) with at least 30GB free space;
 - A cup of coffee, as this will take a few hours ☕
 
-If you prefer having a video guide, you can also watch [Gingas' tutorial](https://youtu.be/S11YsZ2ifaY) which guides you through the install process and offers a couple of tips and tricks she recommends.
+If you prefer having a video guide, you can also watch [Gingas' tutorial](https://youtu.be/S11YsZ2ifaY) which guides you through the install process and offers a couple of tips and tricks she recommends. It is slightly out of date but will cover the important part at least.
 
 ***Please do NOT try to install this list with a pirated copy of Skyrim VR. The install will fail and even if you somehow trick it, SKSE doesn’t work with the cracked exes and you’ll likely waste my time as well as yours when you’ll be inevitably asking for support on why your game is crashing/freezing. Buy the game.***
 
