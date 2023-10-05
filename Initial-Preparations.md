@@ -18,4 +18,4 @@ Then in Steam **right click** Skyrim VR then go to **Properties...** and under *
 # Skyrim's Own Initialisation
 Before we launch Wabbajack and proceed with the install, you need to launch Skyrim VR directly from Steam at least once before moving any further. This will decrypt your newly installed game files and create the registry entries needed for Wabbajack to locate your game install. **This is a mandatory step**.
 
-### You're doing great so far! Let's actually [start downloading Yggdrasil VR ‣](https://github.com/CritLoren/Yggdrasil-vr/wiki/Installing-the-list#downloading-the-installer)
+### You're doing great so far! Before we install things let's cover [some stability and performance fixes ‣](https://github.com/CritLoren/Yggdrasil-VR/wiki/Stability-&-Performance-Steps#stability-fixes). After that just follow the link at the bottom of the page or use the sidebar to get to the following step.
