@@ -80,3 +80,5 @@ If you're playing with an Oculus HMD, you have 3 mutually-exclusive options:
 > the opposite of Oculus Killer (therefore incompatible), it forces Skyrim VR (and other games, though compatibility will vary) to run in Oculus mode, this yields much better performance than Oculus Killer but expect a buggy dash. **it is not compatible with the included upscaler mod** nor VR FPS Stabilizer (not included, but many people do use it so it's worth mentioning);
 #### 3. [Virtual Desktop](https://www.vrdesktop.net)
 > less performance improvement, but less of a hassle to set up, you do have to pay for it though.
+
+### If you're going through the install process now, you're doing great so far! Let's go on and [download the list ‣](https://github.com/CritLoren/Yggdrasil-vr/wiki/Installing-the-list#downloading-the-installer)
