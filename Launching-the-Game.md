@@ -11,9 +11,7 @@ You are now ready to use your new modded Skyrim VR setup! You can either open yo
 
 ## In-Game Setup
 ### Main Menu & Character Creation
-Once you’ve booted to the Skyrim VR you will initially be floating in a black void as everything loads (Yggdrasil (the broken sword) might appear to be floating slightly below you somewhere. Don’t panic, this means that things are still loading). Eventually embers will appear and Yggdrasil and the main menu will pop into view directly in front of you.
-
-Now you just need to select **_New Game_** and wait for the Realm of Lorkhan to finish loading. Design your character as you’d prefer and then name yourself as usual (Look around for a keyboard if it looks like it's stuck asking you for a name).
+Once you’ve booted to the Skyrim VR you will be put into a loading screen and then loaded into the regular Skyrim VR hub. Don't panic, if your install went through correctly this is all as expected. You just need to select **_New Game_** and wait for the Realm of Lorkhan to finish loading. Design your character as you’d prefer and then name yourself as usual (Look around for a keyboard if it looks like it's stuck asking you for a name).
 
 > If the game crashes at this step, you've set up the wrong Open Composite version, you need to use the one [linked above](https://github.com/Kvitekvist/FUS/raw/main/openvr_api.dll) and put that in your Skyrim VR folder.
 
