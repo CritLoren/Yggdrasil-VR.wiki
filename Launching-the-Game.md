@@ -4,9 +4,12 @@ Due to how MO2 works, it will need to be launched in some manner if you want to 
 ![steamwebhelper_yoY4lyLqYK](https://github.com/CritLoren/Yggdrasil-VR/assets/22298459/3ecfb232-dd21-48f8-a3b8-44a2af36eb13)
 
 ## Booting into Skyrim
-You are now ready to use your new modded Skyrim VR setup! You can either open your Steam VR menu and switch to your Virtual Desktop View or take off your headset and manually use your monitor and mouse to click the “Run” button in MO2, making sure that Yggdrasil VR is the selected option.
+You are now ready to use your new modded Skyrim VR setup! You can either open your Steam VR menu and switch to your Virtual Desktop View or take off your headset and manually use your monitor and mouse to click the “Run” button in MO2, making sure that "Launch Yggdrasil VR" is the selected option.
 
-> Here are the Narsil Bindings that the modlist uses, familiarize yourself with them before launching the game:  
+If asked to update the registry path, click "Yes". The modlists is using its own instance of the game folder, so any reshades or enbs you install need to go into that "Game Root" folder too.  
+![image](https://github.com/CritLoren/Yggdrasil-VR/assets/22298459/05f96cf5-12a9-4c58-812f-2155b0634dd9)
+
+Finally, here are the Narsil Bindings that the modlist uses, familiarize yourself with them before launching the game:  
 ![Bindings](https://user-images.githubusercontent.com/22298459/205411593-c4da87cb-39be-4adc-bc15-a853f2490700.jpg)
 
 ## In-Game Setup
