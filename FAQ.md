@@ -1,50 +1,43 @@
 ![Yggdrasil VR](https://github.com/m-vlad/Yggdrasil-vr/blob/main/assets/smol-banner.png)
 
-### Q.1) I’m getting a constant “Waiting” message and my HMD view keeps freezing up. Is my PC too slow?
+### Q.1) I'm confused about the controls/How do I X?
+![Bindings](https://user-images.githubusercontent.com/22298459/205411593-c4da87cb-39be-4adc-bc15-a853f2490700.jpg)
+
+If the controls are somehow too confusing or get in the way, you can disable Narsil Bindings in the optional mods section in MO2 and that'll default to the VRIK bindings.
+
+### Q.2) I’m getting a constant “Waiting” message and my HMD view keeps freezing up. Is my PC too slow?
 Unfortunately, this is a read/write issue, meaning something in your PC has troubles catching up. It’s usually an issue when the game is installed on a HDD as those are too slow for a modded Skyrim setup.
 
-### Q.2) I have a black screen when I launch the game. I can see the game on my desktop but not in my hmd, why is that?
+### Q.3) I have a black screen when I launch the game. I can see the game on my desktop but not in my hmd, why is that?
 This is an issue with Steam. Disable theatre mode for Skyrim VR in the SteamVR settings.
-
-### ~~Q.3) I’m trying to load into my game but it’s just stuck in the main menu with the flame particles?~~
-~~This is an issue with Skyrim not showing the window. What should actually be happening is a pop-up shows up that tells you some mods are missing and ask you if you want to proceed anyway or not at all. For some reason the window does not show up, however it is still waiting for your input. If this happened without you updating the list, then you must’ve disabled something by mistake. Check your MO2. Otherwise just press `Trigger` once.~~
 
 ### Q.4) I'm trying to pray but it says I need to sheathe my weapons? My hands are already empty.
 There is a difference between having your weapons holstered and having empty hands, at least when it comes to Skyrim. You'll need to hold press the left `A` button (or `X` for Oculus) outside of menus, otherwise the game things you're still in fighting mode, just with your hands.
 
-### ~~Q.5) I have a weird grey effect on the edges of my screens, how do I get rid of it?~~
-~~It sounds like you're using an AMD or Nvidia GPU older than 16XX, in which case you want to open the `openvr_mod.cfg` file in your Skyrim VR game folder, and under Foveated Rendering you want to set `"enabled"` to false.~~
-
-### Q.6) The shadows of things seem to be offset somehow and my hands have theirs way outside my hands? How do I fix this?
+### Q.5) The shadows of things seem to be offset somehow and my hands have theirs way outside my hands? How do I fix this?
 Make sure **Dynamic Resolution** is off in the **Settings** > **VR Performance Settings** menu.
 
-### Q.7) I want to be able to see my character, so I can see how I look.
+### Q.6) I want to be able to see my character, so I can see how I look.
 What you want is the **VRIK Selfie mode**, You can turn the feature on in the VRIK MCM under the name *Selfie Mode* in one of the last categories. After you enable it, just lift your right palm up to toggle the feature on or off.
 
-### Q.8) I was in a store and wanted to buy some stuff on display, but the merchant thought I was stealing?
+### Q.7) I was in a store and wanted to buy some stuff on display, but the merchant thought I was stealing?
 To purchase things interact directly with the item via Grip/A. Using HIGGS to loot (over the shoulder) or use/eat them (putting them in your mouth) will count as a crime.
 
-### Q.9) I'm having poor performance, how can I increase it?
+### Q.8) I'm having poor performance, how can I increase it?
 Check the [Performance Tips](https://github.com/CritLoren/Yggdrasil-VR/wiki/Stability-&-Performance-Steps#performance-tips) section.
 
-### Q.10) OK, I got how to increase performance, but what if I want to decrease it? I’ve got a good GPU, I wanna push it more!!
+### Q.9) OK, I got how to increase performance, but what if I want to decrease it? I’ve got a good GPU, I wanna push it more!!
 In-game set the graphic preset under **Settings** > **VR Performance** as high as you can and adjust the fade sliders too. If you still have too high a framerate, consider increasing Super Sampling and if you're on an Nvidia GPU, enabling DLAA under the Upscaler Options section.
 
-### Q.11) How do I sell my stuff? / I can't filter items in my inventory?
-#### Toggle trade direction
+### Q.10) How do I switch between a trader's inventory and mine?
 In the barter menu or the gift menu, keep hitting "left" until you've reached the first item on the category list (titled "All"). Hit "left" again and the trade direction should toggle.
 
-#### Sorting items
+### Q.11) How do I sort through my inventory?
 This applies to any screen where you can see an inventory list. With the first item in the list selected (or nothing selected), hit "up" once to move the sorted column to the next one. Hit "up" twice in quick succession to change the sort direction.
 > For trackpad users, trying using "slow swipe" and "fast swipe" to differentiate between these two actions. The number of controller vibrations indicates how many "up" events the game has registered.
 
-#### Fast scrolling
+### Q.12) Scrolling through lists is soooo slow, is there any way to speed it up?
 If you have a lot of items to scroll through, try moving one of your sticks to the full extent in the direction you want to scroll, then move your other stick in the same direction slowly until you find a sweet spot where the scrolling speeds up drastically. It may take a few tries to get it right.
-
-### Q.12) I'm confused about the controls/How do I X?
-![Bindings](https://user-images.githubusercontent.com/22298459/205411593-c4da87cb-39be-4adc-bc15-a853f2490700.jpg)
-
-If the controls are somehow too confusing or get in the way, you can disable Narsil Bindings in the optional mods section in MO2 and that'll default to the VRIK bindings.
 
 ### Q.13) I’m getting lost too often without the vanilla map/I don’t like Navigate VR.
 If you're finding it hard to find your destination, get the clairvoyance spell. If you feel like this is not for you, scroll to the **Optional Mods** category in MO2 and enable *Re-enable Vanilla Map*. If you want to keep using the maps but need to use the full map for any reason (VIGILANT for example doesn't have a map to buy) there is however a gesture done by hold pressing the stick on your left hand, then moving your hand in a down and back up motion fast (you’ll feel a vibration). This opens the vanilla world map.
