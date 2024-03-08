@@ -73,12 +73,14 @@ If after adjusting your Supersampling and bitrate you're still noticing performa
 This is quite an advanced process, but if nothing else helps and you really want to improve VR performance (especially if you also switched to Windows 11 but noticed a big downgrade in performance, even with all the changes above) I'd recommend switching to Win 10 LTSC. It has way fewer background tasks and in my case it has brought VR performance back from a stuttering mess to buttery smooth in all of my VR games. Results may vary and I'm not responsible if you ended up bricking your PC or losing precious files from this.
 
 ### Oculus Specific
-If you're playing with an Oculus HMD, you have 3 mutually-exclusive options:
+If you're playing with an Oculus HMD, you have 4 mutually-exclusive options:
 #### 1. [Oculus Killer](https://github.com/OpenOculus/OculusKiller)
-> basically disables Oculus' software outside of basic updates and the like, but you need to reapply it every update and it only works wired as far as I've heard; best paired with [VR FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/31392);
-#### 2. [Open Composite](https://github.com/Kvitekvist/FUS/raw/main/openvr_api.dll)
+> Basically disables Oculus' software outside of basic updates and the like, but you need to reapply it every update and it only works wired as far as I've heard; best paired with [VR FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/31392);
+#### 2. [Steam Link](https://www.meta.com/en-gb/experiences/5841245619310585/)
+> This is an alternative to Air Link, it works better in most cases and with some games it even works better than Virtual Desktop from what I've heard. It's also free, so worth trying out; best paired with [VR FPS Stabilizer](https://www.nexusmods.com/skyrimspecialedition/mods/31392);
+#### 3. [Open Composite](https://www.nexusmods.com/skyrimspecialedition/mods/85389)
 > the opposite of Oculus Killer (therefore incompatible), it forces Skyrim VR (and other games, though compatibility will vary) to run in Oculus mode, this yields much better performance than Oculus Killer but expect a buggy dash. **it is not compatible with the included upscaler mod** nor VR FPS Stabilizer (not included, but many people do use it so it's worth mentioning);
-#### 3. [Virtual Desktop](https://www.vrdesktop.net)
+#### 4. [Virtual Desktop](https://www.vrdesktop.net)
 > less performance improvement, but less of a hassle to set up, you do have to pay for it though.
 
 ### If you're going through the install process now, you're doing great so far! Let's go on and [download the list ‣](https://github.com/CritLoren/Yggdrasil-vr/wiki/Installing-the-list#downloading-the-installer)
