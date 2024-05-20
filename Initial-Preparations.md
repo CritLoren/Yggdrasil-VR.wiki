@@ -13,6 +13,7 @@ Then in Steam **right click** Skyrim VR then go to **Properties...** and under *
 2. Make sure you have undeployed any Vortex installations to your Skyrim VR folder, if you've previously used Vortex for Skyrim VR.
 
 3. Create an empty folder on the root of an SSD with enough space (170 GB at least if you're having the downloads separately, 300 GB otherwise). Here is an example of how the path would look like: `X:/Yggdrasil VR/`. This is where you will point the Wabbajack Installer's Installation Location.
+> [!TIP]
 > If you have the 300gb free storage for this list, you can continue as is, however if you don't have enough storage on the drive, or simply want to have the less important files stored somewhere else you may want to create a `MO2 VR Downloads` folder on another drive (can be an HDD this time around).
 
 # Skyrim's Own Initialisation
